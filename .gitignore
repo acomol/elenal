@@ -1,0 +1,38 @@
+# WordPress uploads (media files - too large for Git)
+wp-content/uploads/
+wp-content/uploads.old/
+
+# Cache and temp files
+wp-content/cache/
+wp-content/upgrade/
+wp-content/upgrade-temp-backup/
+wp-content/nitropack/
+wp-content/wflogs/
+wp-content/wp-rocket-config/
+wp-content/advanced-cache.php
+
+# Backup archives (stored in Git LFS, keep originals)
+# *.zip
+# *.gz
+
+# Environment and config
+.env
+wp-config.php
+.htaccess
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node modules (if using build tools)
+node_modules/
+
+# Logs
+*.log
+log.*.txt

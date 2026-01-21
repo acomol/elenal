@@ -1,0 +1,129 @@
+/**
+ * Leader Integration Admin Styles
+ */
+
+/* General Admin Styling */
+.leader-integration-settings {
+    max-width: 1200px;
+}
+
+/* Cards and Status Indicators */
+.leader-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+}
+
+.leader-connection-status {
+    margin: 15px 0;
+}
+
+.leader-status {
+    padding: 8px 12px;
+    border-radius: 3px;
+    display: inline-flex;
+    align-items: center;
+    font-weight: 500;
+}
+
+.leader-status .dashicons {
+    margin-right: 5px;
+}
+
+.leader-status-active {
+    background: #f0f6e9;
+    color: #46b450;
+}
+
+.leader-status-inactive {
+    background: #fef1f1;
+    color: #dc3232;
+}
+
+/* Form Styling */
+.leader-integration-settings .form-table th {
+    width: 200px;
+    padding: 20px 10px 20px 0;
+}
+
+.leader-integration-settings .form-table td {
+    padding: 20px 10px;
+}
+
+.leader-integration-settings .regular-text {
+    width: 100%;
+    max-width: 400px;
+}
+
+.leader-integration-settings .description {
+    margin-top: 6px;
+    color: #666;
+}
+
+/* Tab Navigation */
+.leader-tabs {
+    margin-top: 20px;
+}
+
+.leader-tab-content {
+    display: none;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-top: none;
+}
+
+.leader-tab-content.active {
+    display: block;
+}
+
+.leader-help-section {
+    margin-bottom: 30px;
+}
+
+.leader-help-section h3 {
+    margin-top: 0;
+    color: #23282d;
+}
+
+.leader-help-section ol {
+    margin-left: 20px;
+}
+
+.leader-help-section li {
+    margin-bottom: 8px;
+}
+
+/* Logs Table */
+.wp-list-table.logs {
+    margin-top: 20px;
+}
+
+.wp-list-table.logs th {
+    font-weight: 600;
+}
+
+.leader-log-details pre {
+    background: #f8f9f9;
+    padding: 10px;
+    border: 1px solid #e5e5e5;
+    overflow: auto;
+    max-height: 300px;
+    white-space: pre-wrap;
+    font-family: monospace;
+    font-size: 13px;
+}
+
+/* Responsive */
+@media screen and (max-width: 782px) {
+    .leader-integration-settings .form-table th {
+        width: 100%;
+    }
+
+    .leader-integration-settings .form-table input[type=text] {
+        width: 100%;
+    }
+}

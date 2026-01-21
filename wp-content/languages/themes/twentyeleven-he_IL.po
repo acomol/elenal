@@ -1,0 +1,615 @@
+# Translation of Themes - Twenty Eleven in Hebrew
+# This file is distributed under the same license as the Themes - Twenty Eleven package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2020-07-08 09:14:12+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/3.0.0-alpha.2\n"
+"Language: he_IL\n"
+"Project-Id-Version: Themes - Twenty Eleven\n"
+
+#. Description of the theme
+msgid "The 2011 theme for WordPress is sophisticated, lightweight, and adaptable. Make it yours with a custom menu, header image, and background -- then go further with available theme options for light or dark color scheme, custom link colors, and three layout choices. Twenty Eleven comes equipped with a Showcase page template that transforms your front page into a showcase to show off your best content, widget support galore (sidebar, three footer areas, and a Showcase page widget area), and a custom \"Ephemera\" widget to display your Aside, Link, Quote, or Status posts. Included are styles for print and for the admin editor, support for featured images (as custom header images on posts and pages and as large images on featured \"sticky\" posts), and special styles for six different post formats."
+msgstr "תבנית ברירת המחדל לשנת 2011 היא תבנית מתוחכמת, קלילה, ונוחה מאוד להתאמה אישית. בכמה לחיצות אפשר לשנות את תפריטי הניווט, תמונת הכותרת, או הרקע - ואף לשנות את הצבעים ואת סידור התכנים בעמוד. תבנית העמודים \"חלון ראווה\" מאפשרת להבליט פוסטים נבחרים בעמודים ייעודי, והווידג'ט \"בר חלוף\" מציג בצד את הפוסטים הקצרים שלך - הקישורים, ההערות, הציטוטים והסטטוסים, בהתאם לפורמט הפוסט. בפוסטים בהם יש תמונה ראשית, היא מוצגת במקום תמונת הכותרת, ופוסטים דביקים מקבלים תמונת כותרת גדולה במיוחד. "
+
+#. Theme Name of the theme
+#: inc/block-patterns.php:20
+msgid "Twenty Eleven"
+msgstr "Twenty Eleven"
+
+#. Template Name of the theme
+msgid "Sidebar Template"
+msgstr "תבנית סרגל צד"
+
+#. Template Name of the theme
+msgid "Showcase Template"
+msgstr "תבנית חלון ראווה"
+
+#. translators: %s: Tag title.
+#: tag.php:21
+msgid "Tag Archives: %s"
+msgstr "ארכיון תגיות: %s"
+
+#: single.php:23
+msgid "Next <span class=\"meta-nav\">&rarr;</span>"
+msgstr "הבא <span class=\"meta-nav\">&larr;</span>"
+
+#: single.php:22
+msgid "<span class=\"meta-nav\">&larr;</span> Previous"
+msgstr "<span class=\"meta-nav\">&rarr;</span> הקודם"
+
+#: sidebar.php:26
+msgid "Meta"
+msgstr "כלים"
+
+#: sidebar.php:19
+msgid "Archives"
+msgstr "ארכיון"
+
+#: showcase.php:176
+msgid "Recent Posts"
+msgstr "פוסטים אחרונים"
+
+#. translators: %s: Post title.
+#: showcase.php:164
+msgid "Featuring: %s"
+msgstr "פוסטים נבחרים: %s"
+
+#: showcase.php:83
+msgid "Featured Post"
+msgstr "פוסט ראשי"
+
+#: searchform.php:11 searchform.php:12 searchform.php:13
+msgid "Search"
+msgstr "חיפוש"
+
+#: search.php:56
+msgid "Sorry, but nothing matched your search criteria. Please try again with some different keywords."
+msgstr "לא נמצא תוצאות מתאימות, יש לנסות שוב עם מילות חיפוש אחרות."
+
+#. translators: %s: Search query.
+#: search.php:21
+msgid "Search Results for: %s"
+msgstr "תוצאות חיפוש: %s"
+
+#: inc/widgets.php:198
+msgid "Number of posts to show:"
+msgstr "כמות הפוסטים שיוצגו:"
+
+#: inc/widgets.php:195
+msgid "Title:"
+msgstr "כותרת:"
+
+#: inc/widgets.php:119 inc/widgets.php:128
+msgid "% <span class=\"reply\">comments &rarr;</span>"
+msgstr "% <span class=\"reply\">תגובות &rarr;</span>"
+
+#: inc/widgets.php:119 inc/widgets.php:128
+msgid "1 <span class=\"reply\">comment &rarr;</span>"
+msgstr "<span class=\"reply\">תגובה אחת &larr;</span>"
+
+#: inc/widgets.php:119 inc/widgets.php:128
+msgid "0 <span class=\"reply\">comments &rarr;</span>"
+msgstr "<span class=\"reply\">אין תגובות עדיין &larr;</span> "
+
+#: inc/widgets.php:74
+msgid "Ephemera"
+msgstr "בר חלוף"
+
+#: inc/widgets.php:23
+msgid "Twenty Eleven Ephemera"
+msgstr "בר חלוף"
+
+#: inc/widgets.php:26
+msgid "Use this widget to list your recent Aside, Status, Quote, and Link posts"
+msgstr "ווידג'ט זה מציג את ההערות, הסטאטוסים, הציטוטים או הקישורים האחרון שפרסמת, לפי פורמט הפוסט"
+
+#: inc/theme-options.php:612
+msgid "Layout"
+msgstr "פריסה"
+
+#. translators: %s: Theme name.
+#: inc/theme-options.php:349
+msgid "%s Theme Options"
+msgstr "אפשרויות תבנית %s"
+
+#. translators: %s: Link color.
+#: inc/theme-options.php:308
+msgid "Default color: %s"
+msgstr "הצבע המקורי: %s"
+
+#: inc/theme-options.php:302
+msgid "Select a Color"
+msgstr "צבע"
+
+#: inc/theme-options.php:193
+msgid "One-column, no sidebar"
+msgstr "עמודה אחת, בלי סרגל צדדי"
+
+#: inc/theme-options.php:188
+msgid "Content on right"
+msgstr "תוכן מימין"
+
+#: inc/theme-options.php:183
+msgid "Content on left"
+msgstr "תוכן משמאל"
+
+#: inc/theme-options.php:158
+msgid "Dark"
+msgstr "צבעים כהים"
+
+#: inc/theme-options.php:152
+msgid "Light"
+msgstr "צבעים בהירים"
+
+#: inc/theme-options.php:130
+msgid "Overview"
+msgstr "סקירה"
+
+#: inc/theme-options.php:122
+msgid "<a href=\"https://wordpress.org/support/\" target=\"_blank\">Support</a>"
+msgstr "<a href=\"https://wordpress.org/support/\" target=\"_blank\">תמיכה</a>"
+
+#: inc/theme-options.php:120
+msgid "For more information:"
+msgstr "למידע נוסף"
+
+#: inc/theme-options.php:118
+msgid "Remember to click \"Save Changes\" to save any changes you have made to the theme options."
+msgstr "חשוב ללחוץ על \"לשמור שינויים\" בסוף, אחרת השינויים שעשית לא ישמרו."
+
+#: inc/theme-options.php:116
+msgid "<strong>Default Layout</strong>: You can choose if you want your site&#8217;s default layout to have a sidebar on the left, the right, or not at all."
+msgstr "<strong>סידור העמודים</strong>: אפשר לבחור את סידור העמודות בכל עמוד באתר - התוכן מימין והסרגל הצדדי משמאלו, התוכן משמאל והסרגל הצדדי מימינו, או להסתיר לגמרי את הסרגל הצדדי ולהציג רק עמודת תוכן אחת במרכז."
+
+#: inc/theme-options.php:115
+msgid "<strong>Link Color</strong>: You can choose the color used for text links on your site. You can enter the HTML color or hex code, or you can choose visually by clicking the \"Select a Color\" button to pick from a color wheel."
+msgstr "<strong>צבע קישורים</strong>: את צבע הקישורים אפשר לבחור מתוך גלגל צבעים על ידי לחיצה על הכפתור \"בחר צבע\", או להזין את קוד ה-Hex של הצבע בשדה שליד."
+
+#: inc/theme-options.php:114
+msgid "<strong>Color Scheme</strong>: You can choose a color palette of \"Light\" (light background with dark text) or \"Dark\" (dark background with light text) for your site."
+msgstr "<strong>ערכת צבעים</strong>: אפשר לבחור מבין שתי ערכות צבעים - \"בהיר\", עם רקע בהיר וטקסט כהה, או \"כהה\", עם רקע כהה וטקסט בהיר."
+
+#: inc/theme-options.php:112
+msgid "Some themes provide customization options that are grouped together on a Theme Options screen. If you change themes, options may change or disappear, as they are theme-specific. Your current theme, Twenty Eleven, provides the following Theme Options:"
+msgstr "תבניות מסוימות מציעות אפשרויות מיוחדות להתאמה אישית בעמוד אפשרויות עיצוב. האפשרויות בעמוד זה ייחודיות לתבנית הנוכחית, ולא יפעלו בתבניות אחרות. התבנית הנוכחית שלך, Twenty Eleven, כוללת את האפשרויות הבאות:"
+
+#: inc/theme-options.php:95 inc/theme-options.php:96
+msgid "Theme Options"
+msgstr "אפשרויות"
+
+#: inc/theme-options.php:63
+msgid "Default Layout"
+msgstr "סידור העמודים"
+
+#: inc/theme-options.php:62 inc/theme-options.php:601
+msgid "Link Color"
+msgstr "צבע הקישורים"
+
+#: inc/theme-options.php:56 inc/theme-options.php:576
+msgid "Color Scheme"
+msgstr "ערכת צבעים"
+
+#: image.php:23
+msgid "Next &rarr;"
+msgstr "תמונה הבאה"
+
+#: image.php:22
+msgid "&larr; Previous"
+msgstr "תמונה קודמת"
+
+#: image.php:21
+msgid "Image navigation"
+msgstr "ניווט בתמונות"
+
+#: functions.php:928
+msgid "Skip to secondary content"
+msgstr "לדלג לתוכן המשני"
+
+#: functions.php:926
+msgid "Skip to primary content"
+msgstr "לדלג לתוכן"
+
+#: header.php:148
+msgid "Main menu"
+msgstr "תפריט ראשי"
+
+#. translators: %s: Page number.
+#: header.php:46
+msgid "Page %s"
+msgstr "עמוד %s"
+
+#. translators: 1: The permalink, 2: Time, 3: Date and time, 4: Date and time,
+#. 5: Author posts, 6: Author post link text, 7: Author display name.
+#: functions.php:801
+msgid "<span class=\"sep\">Posted on </span><a href=\"%1$s\" title=\"%2$s\" rel=\"bookmark\"><time class=\"entry-date\" datetime=\"%3$s\">%4$s</time></a><span class=\"by-author\"> <span class=\"sep\"> by </span> <span class=\"author vcard\"><a class=\"url fn n\" href=\"%5$s\" title=\"%6$s\" rel=\"author\">%7$s</a></span></span>"
+msgstr "<span class=\"sep\">פורסם בתאריך </span><a href=\"%1$s\" title=\"%2$s\" rel=\"bookmark\"><time class=\"entry-date\" datetime=\"%3$s\">%4$s</time></a><span class=\"by-author\"> <span class=\"sep\"> על ידי </span> <span class=\"author vcard\"><a class=\"url fn n\" href=\"%5$s\" title=\"%6$s\" rel=\"author\">%7$s</a></span></span>"
+
+#: functions.php:774
+msgid "Reply <span>&darr;</span>"
+msgstr "להגיב <span>&darr;</span>"
+
+#: functions.php:753
+msgid "Your comment is awaiting moderation."
+msgstr "תגובתך ממתינה לאישור."
+
+#. translators: 1: Date, 2: Time.
+#: functions.php:742
+msgid "%1$s at %2$s"
+msgstr "%1$s בשעה %2$s"
+
+#. translators: 1: Comment author, 2: Date and time.
+#: functions.php:735
+msgid "%1$s on %2$s <span class=\"says\">said:</span>"
+msgstr "מאת %1$s בתאריך %2$s<span class=\"says\">:&rlm;</span>"
+
+#: functions.php:715
+msgid "Pingback:"
+msgstr "פינגבאק:"
+
+#: functions.php:610
+msgid "Newer posts <span class=\"meta-nav\">&rarr;</span>"
+msgstr "פוסטים חדשים יותר <span class=\"meta-nav\">&larr;</span>"
+
+#: functions.php:609
+msgid "<span class=\"meta-nav\">&larr;</span> Older posts"
+msgstr "<span class=\"meta-nav\">&rarr;</span> פוסטים ישנים יותר"
+
+#: functions.php:608 single.php:21
+msgid "Post navigation"
+msgstr "ניווט בפוסטים"
+
+#: functions.php:582
+msgid "Footer Area Three"
+msgstr "עמודה שלישית בפוטר"
+
+#: functions.php:570
+msgid "Footer Area Two"
+msgstr "עמודה שניה בפוטר"
+
+#: functions.php:560 functions.php:572 functions.php:584
+msgid "An optional widget area for your site footer"
+msgstr "הפוטר של Twenty Eleven מחולק לשלוש עמודות - אפשר להוסיף ווידג'טים לכל אחת מהעמודות בנפרד"
+
+#: functions.php:558
+msgid "Footer Area One"
+msgstr "עמודה ראשונה בפוטר"
+
+#: functions.php:548
+msgid "The sidebar for the optional Showcase Template"
+msgstr "אזור וידג'טים אופציונאלי לעמודים עם התבנית \"חלון ראווה\""
+
+#: functions.php:546
+msgid "Showcase Sidebar"
+msgstr "סרגל צדדי בעמודי חלון ראווה"
+
+#: functions.php:535
+msgid "Main Sidebar"
+msgstr "סרגל צדדי ראשי"
+
+#. translators: Header image description.
+#: functions.php:283
+msgid "Hanoi Plant"
+msgstr "עץ האנוי"
+
+#. translators: Header image description.
+#: functions.php:277
+msgid "Willow"
+msgstr "ערבה"
+
+#. translators: Header image description.
+#: functions.php:271
+msgid "Lanterns"
+msgstr "פנסים"
+
+#. translators: Header image description.
+#: functions.php:265
+msgid "Chessboard"
+msgstr "לוח שחמט"
+
+#. translators: Header image description.
+#: functions.php:253
+msgid "Trolley"
+msgstr "חשמלית"
+
+#. translators: Header image description.
+#: functions.php:259
+msgid "Pine Cone"
+msgstr "אצטרובל"
+
+#. translators: Header image description.
+#: functions.php:247
+msgid "Shore"
+msgstr "חוף ים"
+
+#. translators: Header image description.
+#: functions.php:241
+msgid "Wheel"
+msgstr "גלגל"
+
+#: functions.php:147
+msgid "Primary Menu"
+msgstr "תפריט ראשי"
+
+#. translators: %s: WordPress
+#: footer.php:37
+msgid "Proudly powered by %s"
+msgstr "פועל על %s"
+
+#: footer.php:34
+msgid "Semantic Personal Publishing Platform"
+msgstr "מערכת אישית וחופשית לניהול אתרים עצמאיים"
+
+#: content.php:16
+msgid "Featured"
+msgstr "פוסט נבחר"
+
+#: content-status.php:19
+msgid "Status"
+msgstr "מצב"
+
+#. translators: %s: Author name.
+#: content-single.php:90
+msgid "View all posts by %s <span class=\"meta-nav\">&rarr;</span>"
+msgstr "להציג את כל הפוסטים מאת %s&rlm; <span class=\"meta-nav\">&larr;</span>"
+
+#. translators: 1: Categories list, 2: Tag list, 3: Permalink, 4: Post title,
+#. 5: Author name, 6: Author URL.
+#: content-single.php:50
+msgid "This entry was posted by <a href=\"%6$s\">%5$s</a>. Bookmark the <a href=\"%3$s\" title=\"Permalink to %4$s\" rel=\"bookmark\">permalink</a>."
+msgstr "מאת <a href=\"%6$s\">%5$s</a>. אפשר להגיע ישירות לפוסט זה <a href=\"%3$s\" title=\"קישור ישיר לפוסט %4$s\" rel=\"bookmark\">עם קישור ישיר</a>."
+
+#. translators: 1: Categories list, 2: Tag list, 3: Permalink, 4: Post title,
+#. 5: Author name, 6: Author URL.
+#: content-single.php:47
+msgid "This entry was posted in %1$s by <a href=\"%6$s\">%5$s</a>. Bookmark the <a href=\"%3$s\" title=\"Permalink to %4$s\" rel=\"bookmark\">permalink</a>."
+msgstr "פוסט זה פורסם בקטגוריה %1$s, מאת <a href=\"%6$s\">%5$s</a>. אפשר להגיע ישירות לפוסט זה <a href=\"%3$s\" title=\"קישור ישיר לפוסט %4$s\" rel=\"bookmark\">עם קישור ישיר</a>."
+
+#. translators: 1: Categories list, 2: Tag list, 3: Permalink, 4: Post title,
+#. 5: Author name, 6: Author URL.
+#: content-single.php:44
+msgid "This entry was posted in %1$s and tagged %2$s by <a href=\"%6$s\">%5$s</a>. Bookmark the <a href=\"%3$s\" title=\"Permalink to %4$s\" rel=\"bookmark\">permalink</a>."
+msgstr "פוסט זה פורסם בקטגוריה %1$s, עם התגיות %2$s, מאת <a href=\"%6$s\">%5$s</a>. אפשר להגיע ישירות לפוסט זה <a href=\"%3$s\" title=\"קישור ישיר לפוסט %4$s\" rel=\"bookmark\">עם קישור ישיר</a>."
+
+#: content-quote.php:15
+msgid "Quote"
+msgstr "ציטוט"
+
+#: content-link.php:19
+msgid "Link"
+msgstr "קישור"
+
+#. translators: %s: Author display name.
+#: content-image.php:51 functions.php:808
+msgid "View all posts by %s"
+msgstr "כל הפוסטים מאת %s&rlm;"
+
+#. translators: 1: The permalink, 2: Date and time, 3: Date and time, 4: Author
+#. link, 5: Author link title, 6: Author display name.
+#: content-image.php:45
+msgid "<a href=\"%1$s\" rel=\"bookmark\"><time class=\"entry-date\" datetime=\"%2$s\">%3$s</time></a><span class=\"by-author\"> <span class=\"sep\"> by </span> <span class=\"author vcard\"><a class=\"url fn n\" href=\"%4$s\" title=\"%5$s\" rel=\"author\">%6$s</a></span></span>"
+msgstr "<a href=\"%1$s\" rel=\"bookmark\"><time class=\"entry-date\" datetime=\"%2$s\">%3$s</time></a><span class=\"by-author\"> <span class=\"sep\"> מאת </span> <span class=\"author vcard\"><a class=\"url fn n\" href=\"%4$s\" title=\"%5$s\" rel=\"author\">%6$s</a></span></span>"
+
+#: content-image.php:18
+msgid "Image"
+msgstr "תמונה"
+
+#. translators: 1: CSS classes, 2: List of tags.
+#. translators: 1: CSS classes, 2: Tag list.
+#: content-gallery.php:101 content-image.php:80 content-quote.php:77
+#: content.php:86
+msgid "<span class=\"%1$s\">Tagged</span> %2$s"
+msgstr "<span class=\"%1$s\">עם התגים</span> %2$s"
+
+#. translators: 1: CSS classes, 2: List of categories.
+#. translators: 1: CSS classes, 2: Category list.
+#: content-gallery.php:83 content-image.php:66 content-quote.php:59
+#: content.php:66
+msgid "<span class=\"%1$s\">Posted in</span> %2$s"
+msgstr "<span class=\"%1$s\">פורסם בקטגוריה</span> %2$s"
+
+#. translators: %s: Post title.
+#: content-gallery.php:52 showcase.php:129
+msgid "Permalink to %s"
+msgstr "קישור קבוע לפוסט %s"
+
+#. translators: 1: Link attributes, 2: Number of photos.
+#: content-gallery.php:50
+msgid "This gallery contains <a %1$s>%2$s photo</a>."
+msgid_plural "This gallery contains <a %1$s>%2$s photos</a>."
+msgstr[0] "גלריה זו מכילה <a %1$s>תמונה אחת</a>"
+msgstr[1] "גלריה זו מכילה <a %1$s>%2$s תמונות</a>"
+
+#: content-gallery.php:19
+msgid "Gallery"
+msgstr "גלריה"
+
+#. translators: 1: Category list, 3: Post permalink, 4: Post title.
+#: content-featured.php:43
+msgid "This entry was posted in %1$s. Bookmark the <a href=\"%3$s\" title=\"Permalink to %4$s\" rel=\"bookmark\">permalink</a>."
+msgstr "פורסם בקטגוריה %1$s. אפשר להגיע לכאן <a href=\"%3$s\" title=\"קישור ישיר %4$s\" rel=\"bookmark\">עם קישור ישיר</a>."
+
+#. translators: 1: Category list, 2: Tag list, 3: Post permalink, 4: Post
+#. title.
+#: content-featured.php:40
+msgid "This entry was posted in %1$s and tagged %2$s. Bookmark the <a href=\"%3$s\" title=\"Permalink to %4$s\" rel=\"bookmark\">permalink</a>."
+msgstr "פורסם בקטגוריה %1$s, עם התגים %2$s. אפשר להגיע לכאן <a href=\"%3$s\" title=\"קישור ישיר %4$s\" rel=\"bookmark\">עם קישור ישיר</a>."
+
+#. translators: Used between list items, there is a space after the comma.
+#: content-featured.php:36 content-featured.php:49 content-gallery.php:76
+#: content-gallery.php:91 content-image.php:59 content-image.php:73
+#: content-quote.php:52 content-quote.php:67 content-single.php:37
+#: content-single.php:40 content.php:59 content.php:76
+msgid ", "
+msgstr ", "
+
+#: content-aside.php:53 content-featured.php:56 content-gallery.php:114
+#: content-image.php:90 content-intro.php:26 content-link.php:53
+#: content-page.php:28 content-quote.php:90 content-single.php:64
+#: content-status.php:66 content.php:100 functions.php:715 functions.php:747
+#: image.php:46
+msgid "Edit"
+msgstr "עריכה"
+
+#: content-aside.php:51 content-gallery.php:111 content-image.php:86
+#: content-link.php:51 content-quote.php:87 content-status.php:64
+#: content.php:97 showcase.php:220
+msgid "<b>%</b> Replies"
+msgstr "<b>%</b> תגובות"
+
+#: content-aside.php:51 content-gallery.php:111 content-image.php:86
+#: content-link.php:51 content-quote.php:87 content-status.php:64
+#: content.php:97 showcase.php:220
+msgid "<b>1</b> Reply"
+msgstr "תגובה <b>אחת</b>"
+
+#: content-aside.php:51 content-gallery.php:111 content-image.php:86
+#: content-link.php:51 content-quote.php:87 content-status.php:64
+#: content.php:97 showcase.php:220
+msgid "Leave a reply"
+msgstr "כתיבת תגובה"
+
+#: content-aside.php:39 content-featured.php:26 content-gallery.php:63
+#: content-image.php:33 content-intro.php:21 content-link.php:39
+#: content-page.php:21 content-quote.php:39 content-single.php:27
+#: content-status.php:52 content.php:45 image.php:122
+msgid "Pages:"
+msgstr ":עמודים"
+
+#: content-aside.php:35 content-gallery.php:34 content-image.php:29
+#: content-link.php:35 content-quote.php:35 content-status.php:48
+#: content.php:41 functions.php:462
+msgid "Continue reading <span class=\"meta-nav\">&rarr;</span>"
+msgstr "להמשיך לקרוא <span class=\"meta-nav\">&larr;</span>"
+
+#: content-aside.php:24 content-image.php:23 content-link.php:24
+#: content-quote.php:24 content-status.php:24 content.php:30
+msgctxt "comments number"
+msgid "%"
+msgstr "%"
+
+#: content-aside.php:24 content-image.php:23 content-link.php:24
+#: content-quote.php:24 content-status.php:24 content.php:30
+msgctxt "comments number"
+msgid "1"
+msgstr "1"
+
+#: content-aside.php:24 content-image.php:23 content-link.php:24
+#: content-quote.php:24 content-status.php:24 content.php:30
+msgid "Reply"
+msgstr "להגיב"
+
+#: content-aside.php:19
+msgid "Aside"
+msgstr "הערה"
+
+#: comments.php:87
+msgid "Comments are closed."
+msgstr "סגור לתגובות."
+
+#: comments.php:55 comments.php:76
+msgid "Newer Comments &rarr;"
+msgstr "תגובות חדשות יותר &larr;"
+
+#: comments.php:54 comments.php:75
+msgid "&larr; Older Comments"
+msgstr "&rarr; תגובות ישנות יותר"
+
+#: comments.php:53 comments.php:74
+msgid "Comment navigation"
+msgstr "ניווט בתגובות"
+
+#. translators: 1: The number of comments, 2: The post title.
+#: comments.php:43
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] "תגובה %1$s בנושא &ldquo;%2$s&rdquo;"
+msgstr[1] "%1$s תגובות בנושא &ldquo;%2$s&rdquo;"
+
+#: comments.php:17
+msgid "This post is password protected. Enter the password to view any comments."
+msgstr "זהו פוסט מוגן - נדרשת סיסמה כדי לקרוא את התגובות."
+
+#. translators: %s: �ategory title.
+#: category.php:21
+msgid "Category Archives: %s"
+msgstr "ארכיון הקטגוריה: %s"
+
+#. translators: Author display name.
+#. translators: %s: Author name.
+#: author.php:70 content-single.php:82
+msgid "About %s"
+msgstr "אודות %s"
+
+#. translators: %s: Author display name.
+#: author.php:32
+msgid "Author Archives: %s"
+msgstr "ארכיון פוסטים מאת: %s&rlm;"
+
+#: archive.php:71 author.php:106 category.php:70 index.php:44 tag.php:70
+msgid "Apologies, but no results were found for the requested archive. Perhaps searching will help find a related post."
+msgstr "ביקשת להציג פוסטים מהארכיון, אבל אין פוסטים בארכיון שביקשת לראות. אם רצית פוסט מסויים, אפשר לנסות לחפש אותו."
+
+#: archive.php:67 author.php:102 category.php:66 index.php:40 search.php:52
+#: tag.php:66
+msgid "Nothing Found"
+msgstr "לא נמצא"
+
+#: archive.php:35
+msgid "Blog Archives"
+msgstr "ארכיון הבלוג"
+
+#. translators: %s: Date.
+#: archive.php:33
+msgctxt "yearly archives date format"
+msgid "Y"
+msgstr "Y"
+
+#. translators: %s: Date.
+#: archive.php:33
+msgid "Yearly Archives: %s"
+msgstr "ארכיון שנתי: %s"
+
+#. translators: %s: Date.
+#: archive.php:30
+msgctxt "monthly archives date format"
+msgid "F Y"
+msgstr "F Y"
+
+#. translators: %s: Date.
+#: archive.php:30
+msgid "Monthly Archives: %s"
+msgstr "ארכיון חודשי: %s"
+
+#. translators: %s: Date.
+#: archive.php:27
+msgid "Daily Archives: %s"
+msgstr "ארכיון יומי: %s"
+
+#: 404.php:28
+msgid "Most Used Categories"
+msgstr "קטגוריות בולטות"
+
+#: 404.php:21
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching, or one of the links below, can help."
+msgstr "הפריט שחיפשת לא נמצא, ניתן להשתמש בחיפוש או להיעזר בקישור למטה."
+
+#: 404.php:17
+msgid "This is somewhat embarrassing, isn&rsquo;t it?"
+msgstr "זה קצת מביך, לא?"
+
+#. Author URI of the theme
+#: footer.php:34
+msgid "https://wordpress.org/"
+msgstr "https://he.wordpress.org/"
+
+#. Author of the theme
+msgid "the WordPress team"
+msgstr "צוות וורדפרס"
+
+#. Theme URI of the theme
+msgid "https://wordpress.org/themes/twentyeleven/"
+msgstr "https://he.wordpress.org/themes/twentyeleven/"
