@@ -1,0 +1,1347 @@
+0000.000 (0) Opened log file at time: Wed, 21 Jan 2026 11:44:53 +0000 on https://www.elenal.co.il
+0000.001 (0) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.26.1 WP: 6.6.2 PHP: 7.4.33 (litespeed, Linux cpanel23.livedns.co.il 4.18.0-147.8.1.el8.lve.1.x86_64 #1 SMP Mon Jun 29 09:55:57 EDT 2020 x86_64) MySQL: 8.0.44-cll-lve (max packet size=268435456) WPLANG: he_IL Server: LiteSpeed safe_mode: 0 max_execution_time: 900 memory_limit: 512M (used: 119.8M | 12M) multisite: N openssl: OpenSSL 1.1.1w  11 Sep 2023 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: N
+0000.029 (0) Free space on disk containing Updraft's temporary directory: 208100.9 MB
+0000.035 (0) Tasks: Backup files: 1 (schedule: unset) Backup DB: 1 (schedule: unset)
+0000.036 (0) Semaphore (fd, wpug_options) being initialised
+0000.039 (0) Requesting semaphore lock (fd) (apparently not via scheduler)
+0000.040 (0) Set semaphore last lock (fd) time to 2026-01-21 11:44:53
+0000.041 (0) Semaphore lock (fd) complete
+0000.043 (0) Backup run: resumption=0, nonce=2d189f3228d8, file_nonce=2d189f3228d8 begun at=1768995893 (0s ago), job type=backup
+0000.044 (0) Scheduling a resumption (1) after 300 seconds (1768996193) in case this run gets aborted
+0000.052 (0) Checking if we have a zip executable available
+0000.053 (0) Testing: /usr/bin/zip
+0000.056 (0) Output: zip warning: binziptest/test.zip not found or empty
+0000.056 (0) Output: adding: binziptest/subdir1/	(in=0) (out=0) (stored 0%)
+0000.057 (0) Output: adding: binziptest/subdir1/subdir2/	(in=0) (out=0) (stored 0%)
+0000.057 (0) Output: adding: binziptest/subdir1/subdir2/test.html	(in=131) (out=107) (deflated 18%)
+0000.058 (0) Output: total bytes=131, compressed=107 -> 18% savings
+0000.064 (0) Output: adding: binziptest/subdir1/subdir2/test2.html	(in=138) (out=113) (deflated 18%)
+0000.066 (0) Output: total bytes=269, compressed=220 -> 18% savings
+0000.070 (0) Working binary zip found: /usr/bin/zip
+0000.072 (0) Zip engine: found/will use a binary zip: /usr/bin/zip
+0000.072 (0) Creation of backups of directories: beginning
+0000.075 (0) Beginning creation of dump of plugins (split every: 400 MB)
+0002.441 (0) Total entities for the zip file: 3141 directories, 16699 files (0 skipped as non-modified), 231.2 MB
+0002.444 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 100 files added (on-disk size: 0 KB)
+0002.445 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 200 files added (on-disk size: 0 KB)
+0002.447 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 300 files added (on-disk size: 0 KB)
+0002.448 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 400 files added (on-disk size: 0 KB)
+0002.449 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 500 files added (on-disk size: 0 KB)
+0002.451 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 600 files added (on-disk size: 0 KB)
+0002.453 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 700 files added (on-disk size: 0 KB)
+0002.454 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 800 files added (on-disk size: 0 KB)
+0002.455 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 900 files added (on-disk size: 0 KB)
+0002.456 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 1000 files added (on-disk size: 0 KB)
+0002.457 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (11.6 MB, 16699 files batched, 1001 (1001) added so far); re-opening (prior size: 0 KB)
+0006.058 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: size is now: 6.50 MB
+0006.060 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 1100 files added (on-disk size: 6640.9 KB)
+0006.063 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 1200 files added (on-disk size: 6640.9 KB)
+0006.068 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 1300 files added (on-disk size: 6640.9 KB)
+0006.072 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 1400 files added (on-disk size: 6640.9 KB)
+0006.073 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 1500 files added (on-disk size: 6640.9 KB)
+0006.075 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 1600 files added (on-disk size: 6640.9 KB)
+0006.076 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 1700 files added (on-disk size: 6640.9 KB)
+0006.087 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 1800 files added (on-disk size: 6640.9 KB)
+0006.090 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 1900 files added (on-disk size: 6640.9 KB)
+0006.091 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 2000 files added (on-disk size: 6640.9 KB)
+0006.092 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (9.3 MB, 16699 files batched, 1001 (2002) added so far); re-opening (prior size: 6640.9 KB)
+0009.542 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: size is now: 9.20 MB
+0009.545 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 2100 files added (on-disk size: 9447.3 KB)
+0009.547 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 2200 files added (on-disk size: 9447.3 KB)
+0009.548 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 2300 files added (on-disk size: 9447.3 KB)
+0009.549 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 2400 files added (on-disk size: 9447.3 KB)
+0009.550 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 2500 files added (on-disk size: 9447.3 KB)
+0009.552 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 2600 files added (on-disk size: 9447.3 KB)
+0009.553 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 2700 files added (on-disk size: 9447.3 KB)
+0009.555 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 2800 files added (on-disk size: 9447.3 KB)
+0009.557 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 2900 files added (on-disk size: 9447.3 KB)
+0009.558 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 3000 files added (on-disk size: 9447.3 KB)
+0009.559 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (4.2 MB, 16699 files batched, 1001 (3003) added so far); re-opening (prior size: 9447.3 KB)
+0012.869 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 3100 files added (on-disk size: 10925.1 KB)
+0012.870 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 3200 files added (on-disk size: 10925.1 KB)
+0012.872 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 3300 files added (on-disk size: 10925.1 KB)
+0012.873 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 3400 files added (on-disk size: 10925.1 KB)
+0012.874 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 3500 files added (on-disk size: 10925.1 KB)
+0012.875 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 3600 files added (on-disk size: 10925.1 KB)
+0012.876 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 3700 files added (on-disk size: 10925.1 KB)
+0012.877 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 25 MB added on this batch (25 MB, 16699 files batched, 746 (3749) added so far); re-opening (prior size: 10925.1 KB)
+0020.839 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: size is now: 15.90 MB
+0020.844 (0) A useful amount of data was added after this amount of zip processing: 8.3 s (normalised: 8.3 s, rate: 3086.3 KB/s)
+0020.849 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 3800 files added (on-disk size: 16305.3 KB)
+0020.851 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 3900 files added (on-disk size: 16305.3 KB)
+0020.852 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 4000 files added (on-disk size: 16305.3 KB)
+0020.854 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 4100 files added (on-disk size: 16305.3 KB)
+0020.855 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 4200 files added (on-disk size: 16305.3 KB)
+0020.856 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 4300 files added (on-disk size: 16305.3 KB)
+0020.858 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 4400 files added (on-disk size: 16305.3 KB)
+0020.859 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 4500 files added (on-disk size: 16305.3 KB)
+0020.861 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 4600 files added (on-disk size: 16305.3 KB)
+0020.862 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 4700 files added (on-disk size: 16305.3 KB)
+0020.864 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (21.7 MB, 16699 files batched, 1001 (4750) added so far); re-opening (prior size: 16305.3 KB)
+0030.161 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: size is now: 23.50 MB
+0030.166 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 4800 files added (on-disk size: 24026.3 KB)
+0030.168 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 4900 files added (on-disk size: 24026.3 KB)
+0030.169 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 5000 files added (on-disk size: 24026.3 KB)
+0030.170 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 5100 files added (on-disk size: 24026.3 KB)
+0030.171 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 5200 files added (on-disk size: 24026.3 KB)
+0030.173 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 5300 files added (on-disk size: 24026.3 KB)
+0030.174 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 5400 files added (on-disk size: 24026.3 KB)
+0030.175 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 5500 files added (on-disk size: 24026.3 KB)
+0030.176 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 5600 files added (on-disk size: 24026.3 KB)
+0030.178 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 5700 files added (on-disk size: 24026.3 KB)
+0030.179 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (13.5 MB, 16699 files batched, 1001 (5751) added so far); re-opening (prior size: 24026.3 KB)
+0038.549 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 5800 files added (on-disk size: 28023.2 KB)
+0038.551 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 5900 files added (on-disk size: 28023.2 KB)
+0038.552 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 6000 files added (on-disk size: 28023.2 KB)
+0038.554 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 6100 files added (on-disk size: 28023.2 KB)
+0038.555 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 6200 files added (on-disk size: 28023.2 KB)
+0038.556 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 6300 files added (on-disk size: 28023.2 KB)
+0038.558 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 6400 files added (on-disk size: 28023.2 KB)
+0038.559 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 6500 files added (on-disk size: 28023.2 KB)
+0038.562 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 6600 files added (on-disk size: 28023.2 KB)
+0038.564 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 6700 files added (on-disk size: 28023.2 KB)
+0038.568 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (18.7 MB, 16699 files batched, 1001 (6752) added so far); re-opening (prior size: 28023.2 KB)
+0048.405 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 6800 files added (on-disk size: 31870 KB)
+0048.407 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 6900 files added (on-disk size: 31870 KB)
+0048.409 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 7000 files added (on-disk size: 31870 KB)
+0048.410 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 7100 files added (on-disk size: 31870 KB)
+0048.411 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 7200 files added (on-disk size: 31870 KB)
+0048.412 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 7300 files added (on-disk size: 31870 KB)
+0048.414 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 7400 files added (on-disk size: 31870 KB)
+0048.415 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 7500 files added (on-disk size: 31870 KB)
+0048.416 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 7600 files added (on-disk size: 31870 KB)
+0048.418 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 7700 files added (on-disk size: 31870 KB)
+0048.419 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (5.8 MB, 16699 files batched, 1001 (7753) added so far); re-opening (prior size: 31870 KB)
+0056.695 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 7800 files added (on-disk size: 34643.9 KB)
+0056.696 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 7900 files added (on-disk size: 34643.9 KB)
+0056.698 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 8000 files added (on-disk size: 34643.9 KB)
+0056.699 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 8100 files added (on-disk size: 34643.9 KB)
+0056.701 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 8200 files added (on-disk size: 34643.9 KB)
+0056.702 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 8300 files added (on-disk size: 34643.9 KB)
+0056.703 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 8400 files added (on-disk size: 34643.9 KB)
+0056.705 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 8500 files added (on-disk size: 34643.9 KB)
+0056.706 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 8600 files added (on-disk size: 34643.9 KB)
+0056.707 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 8700 files added (on-disk size: 34643.9 KB)
+0056.708 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (23.3 MB, 16699 files batched, 1001 (8754) added so far); re-opening (prior size: 34643.9 KB)
+0070.290 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: size is now: 42.80 MB
+0070.293 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 8800 files added (on-disk size: 43830.4 KB)
+0070.294 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 8900 files added (on-disk size: 43830.4 KB)
+0070.295 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 9000 files added (on-disk size: 43830.4 KB)
+0070.296 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 9100 files added (on-disk size: 43830.4 KB)
+0070.298 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 9200 files added (on-disk size: 43830.4 KB)
+0070.299 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 9300 files added (on-disk size: 43830.4 KB)
+0070.300 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 9400 files added (on-disk size: 43830.4 KB)
+0070.301 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 9500 files added (on-disk size: 43830.4 KB)
+0070.303 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 9600 files added (on-disk size: 43830.4 KB)
+0070.304 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 9700 files added (on-disk size: 43830.4 KB)
+0070.305 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (13.9 MB, 16699 files batched, 1001 (9755) added so far); re-opening (prior size: 43830.4 KB)
+0082.143 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 9800 files added (on-disk size: 47851.5 KB)
+0082.145 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 9900 files added (on-disk size: 47851.5 KB)
+0082.146 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 10000 files added (on-disk size: 47851.5 KB)
+0082.147 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 10100 files added (on-disk size: 47851.5 KB)
+0082.149 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 10200 files added (on-disk size: 47851.5 KB)
+0082.150 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 10300 files added (on-disk size: 47851.5 KB)
+0082.151 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 10400 files added (on-disk size: 47851.5 KB)
+0082.153 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 10500 files added (on-disk size: 47851.5 KB)
+0082.154 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 10600 files added (on-disk size: 47851.5 KB)
+0082.155 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 10700 files added (on-disk size: 47851.5 KB)
+0082.156 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (14.9 MB, 16699 files batched, 1001 (10756) added so far); re-opening (prior size: 47851.5 KB)
+0095.700 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 10800 files added (on-disk size: 53023.3 KB)
+0095.702 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 10900 files added (on-disk size: 53023.3 KB)
+0095.703 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 11000 files added (on-disk size: 53023.3 KB)
+0095.704 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 11100 files added (on-disk size: 53023.3 KB)
+0095.705 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 11200 files added (on-disk size: 53023.3 KB)
+0095.706 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 11300 files added (on-disk size: 53023.3 KB)
+0095.707 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 11400 files added (on-disk size: 53023.3 KB)
+0095.708 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 11500 files added (on-disk size: 53023.3 KB)
+0095.710 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 11600 files added (on-disk size: 53023.3 KB)
+0095.711 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 11700 files added (on-disk size: 53023.3 KB)
+0095.712 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (19.8 MB, 16699 files batched, 1001 (11757) added so far); re-opening (prior size: 53023.3 KB)
+0110.964 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 11800 files added (on-disk size: 59366.6 KB)
+0110.965 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 11900 files added (on-disk size: 59366.6 KB)
+0110.967 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 12000 files added (on-disk size: 59366.6 KB)
+0110.969 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 12100 files added (on-disk size: 59366.6 KB)
+0110.970 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 12200 files added (on-disk size: 59366.6 KB)
+0110.972 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 12300 files added (on-disk size: 59366.6 KB)
+0110.974 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 12400 files added (on-disk size: 59366.6 KB)
+0110.975 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 12500 files added (on-disk size: 59366.6 KB)
+0110.977 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 12600 files added (on-disk size: 59366.6 KB)
+0110.979 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 12700 files added (on-disk size: 59366.6 KB)
+0110.980 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (3.6 MB, 16699 files batched, 1001 (12758) added so far); re-opening (prior size: 59366.6 KB)
+0123.633 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 12800 files added (on-disk size: 60739.6 KB)
+0123.635 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 12900 files added (on-disk size: 60739.6 KB)
+0123.636 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 13000 files added (on-disk size: 60739.6 KB)
+0123.637 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 13100 files added (on-disk size: 60739.6 KB)
+0123.638 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 13200 files added (on-disk size: 60739.6 KB)
+0123.640 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 13300 files added (on-disk size: 60739.6 KB)
+0123.641 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 13400 files added (on-disk size: 60739.6 KB)
+0123.642 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 13500 files added (on-disk size: 60739.6 KB)
+0123.644 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 13600 files added (on-disk size: 60739.6 KB)
+0123.645 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 13700 files added (on-disk size: 60739.6 KB)
+0123.646 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (7.9 MB, 16699 files batched, 1001 (13759) added so far); re-opening (prior size: 60739.6 KB)
+0137.916 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 13800 files added (on-disk size: 63915 KB)
+0137.918 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 13900 files added (on-disk size: 63915 KB)
+0137.919 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 14000 files added (on-disk size: 63915 KB)
+0137.920 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 14100 files added (on-disk size: 63915 KB)
+0137.921 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 14200 files added (on-disk size: 63915 KB)
+0137.923 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 14300 files added (on-disk size: 63915 KB)
+0137.924 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 14400 files added (on-disk size: 63915 KB)
+0137.925 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 14500 files added (on-disk size: 63915 KB)
+0137.926 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 14600 files added (on-disk size: 63915 KB)
+0137.928 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 14700 files added (on-disk size: 63915 KB)
+0137.928 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (8.4 MB, 16699 files batched, 1001 (14760) added so far); re-opening (prior size: 63915 KB)
+0153.354 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 14800 files added (on-disk size: 68687.6 KB)
+0153.356 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 14900 files added (on-disk size: 68687.6 KB)
+0153.357 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 15000 files added (on-disk size: 68687.6 KB)
+0153.359 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 15100 files added (on-disk size: 68687.6 KB)
+0153.371 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 15200 files added (on-disk size: 68687.6 KB)
+0153.374 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 15300 files added (on-disk size: 68687.6 KB)
+0153.378 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 15400 files added (on-disk size: 68687.6 KB)
+0153.381 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 15500 files added (on-disk size: 68687.6 KB)
+0153.383 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 15600 files added (on-disk size: 68687.6 KB)
+0153.385 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 15700 files added (on-disk size: 68687.6 KB)
+0153.387 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (9.7 MB, 16699 files batched, 1001 (15761) added so far); re-opening (prior size: 68687.6 KB)
+0168.534 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 15800 files added (on-disk size: 71968.9 KB)
+0168.536 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 15900 files added (on-disk size: 71968.9 KB)
+0168.537 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 16000 files added (on-disk size: 71968.9 KB)
+0168.538 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 16100 files added (on-disk size: 71968.9 KB)
+0168.540 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 16200 files added (on-disk size: 71968.9 KB)
+0168.541 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 16300 files added (on-disk size: 71968.9 KB)
+0168.542 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 16400 files added (on-disk size: 71968.9 KB)
+0168.543 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 16500 files added (on-disk size: 71968.9 KB)
+0168.544 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.tmp: 16600 files added (on-disk size: 71968.9 KB)
+0183.771 (0) Creating zip file manifest (backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.list-temp.tmp)
+0183.920 (0) Successfully created zip file manifest (size: 1385520)
+0184.354 (0) Created plugins zip (0) - 77486.2 KB in 184.3 s (420.5 KB/s) (sha1: 45714e29517eae561ad3e456286a17a7b7e4bcc9, sha256: 431d9653e6539a69565f0dbcfe9e1cf4df8e7ff8212da0c83f373ca94057b233)
+0184.363 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0184.363 (0) No remote despatch: user chose no remote backup service
+0184.364 (0) Recording as successfully uploaded: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip
+0184.365 (0) Deleting zip manifest (backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip.list.tmp)
+0184.366 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0184.367 (0) Number of backup sets in history: 0; groups (db): 1
+0184.367 (0) Number of backup sets in history: 0; groups (files): 1
+0184.367 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0184.370 (0) Beginning creation of dump of themes (split every: 400 MB)
+0184.433 (0) Total entities for the zip file: 388 directories, 2062 files (0 skipped as non-modified), 54.5 MB
+0184.435 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip.tmp: 100 files added (on-disk size: 0 KB)
+0184.437 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip.tmp: 200 files added (on-disk size: 0 KB)
+0184.439 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip.tmp: 300 files added (on-disk size: 0 KB)
+0184.440 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip.tmp: 400 files added (on-disk size: 0 KB)
+0184.441 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip.tmp: 500 files added (on-disk size: 0 KB)
+0184.442 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip.tmp: 600 files added (on-disk size: 0 KB)
+0184.444 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip.tmp: 700 files added (on-disk size: 0 KB)
+0184.445 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip.tmp: 800 files added (on-disk size: 0 KB)
+0184.446 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip.tmp: 900 files added (on-disk size: 0 KB)
+0184.448 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip.tmp: 1000 files added (on-disk size: 0 KB)
+0184.448 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (15.4 MB, 2062 files batched, 1001 (1001) added so far); re-opening (prior size: 0 KB)
+0188.492 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip.tmp: size is now: 4.30 MB
+0188.501 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip.tmp: 1100 files added (on-disk size: 4391.2 KB)
+0188.503 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip.tmp: 1200 files added (on-disk size: 4391.2 KB)
+0188.504 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip.tmp: 1300 files added (on-disk size: 4391.2 KB)
+0188.506 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip.tmp: 1400 files added (on-disk size: 4391.2 KB)
+0188.507 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 25 MB added on this batch (25 MB, 2062 files batched, 400 (1401) added so far); re-opening (prior size: 4391.2 KB)
+0195.435 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip.tmp: size is now: 8.80 MB
+0195.438 (0) A useful amount of data was added after this amount of zip processing: 7.9 s (normalised: 7.9 s, rate: 3243 KB/s)
+0195.439 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip.tmp: 1500 files added (on-disk size: 9041 KB)
+0195.441 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip.tmp: 1600 files added (on-disk size: 9041 KB)
+0195.442 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip.tmp: 1700 files added (on-disk size: 9041 KB)
+0195.443 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip.tmp: 1800 files added (on-disk size: 9041 KB)
+0195.444 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip.tmp: 1900 files added (on-disk size: 9041 KB)
+0195.446 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip.tmp: 2000 files added (on-disk size: 9041 KB)
+0201.250 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip.tmp: size is now: 14.60 MB
+0201.262 (0) Creating zip file manifest (backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip.list-temp.tmp)
+0201.278 (0) Successfully created zip file manifest (size: 146720)
+0201.365 (0) Created themes zip (0) - 14923.8 KB in 17 s (879.2 KB/s) (sha1: a9886eafb34aca385b42405cbf914f78ff186438, sha256: d0149f97cd6b36baaa5d4010b4b60ff51b7ad5292eda56e77dca4e84a9c3d5b5)
+0201.368 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0201.370 (0) No remote despatch: user chose no remote backup service
+0201.371 (0) Recording as successfully uploaded: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip
+0201.372 (0) Deleting zip manifest (backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip.list.tmp)
+0201.374 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0201.376 (0) Number of backup sets in history: 0; groups (db): 1
+0201.376 (0) Number of backup sets in history: 0; groups (files): 1
+0201.378 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0201.381 (0) Exclusion option setting (uploads): backup*,*backups,backwpup*,wp-clone,snapshots,wp-staging
+0201.381 (0) Looking for candidates to backup in: /home/elenalco/public_html/wp-content/uploads
+0201.382 (0) finding files: woocommerce-placeholder-1024x1024.png: adding to list (1)
+0201.382 (0) finding files: woocommerce-placeholder-600x600.png: adding to list (2)
+0201.383 (0) finding files: woocommerce-placeholder-1200x1200.png: adding to list (3)
+0201.383 (0) finding files: woocommerce-placeholder-1024x1024.png.webp: adding to list (4)
+0201.384 (0) finding files: woocommerce-placeholder-768x768.png: adding to list (5)
+0201.384 (0) finding files: woocommerce-placeholder-100x100.png: adding to list (6)
+0201.385 (0) finding files: woocommerce-placeholder-768x768.png.webp: adding to list (7)
+0201.385 (0) finding files: woocommerce-placeholder-150x150.png.webp: adding to list (8)
+0201.385 (0) finding files: woocommerce-placeholder-300x300.png.webp: adding to list (9)
+0201.386 (0) finding files: woocommerce-placeholder-150x150.png: adding to list (10)
+0201.386 (0) finding files: woocommerce-placeholder-1200x1200.png.webp: adding to list (11)
+0201.386 (0) finding files: woocommerce-placeholder.png.webp: adding to list (12)
+0201.387 (0) finding files: woocommerce-placeholder.png: adding to list (13)
+0201.387 (0) finding files: woocommerce-placeholder-350x350.png: adding to list (14)
+0201.388 (0) finding files: woocommerce-placeholder-300x300.png: adding to list (15)
+0201.388 (0) finding files: cfdb7_uploads: adding to list (16)
+0201.389 (0) finding files: so-css: adding to list (17)
+0201.389 (0) finding files: backup: skipping: excluded by options (glob)
+0201.389 (0) finding files: premium-addons-elementor: adding to list (18)
+0201.390 (0) finding files: woocommerce_uploads: adding to list (19)
+0201.390 (0) finding files: wpallimport: adding to list (20)
+0201.391 (0) finding files: essential-addons-elementor: adding to list (21)
+0201.391 (0) finding files: wpcode: adding to list (22)
+0201.392 (0) finding files: facebook_for_woocommerce: adding to list (23)
+0201.392 (0) finding files: wpcf7_uploads: adding to list (24)
+0201.392 (0) finding files: wpdesk-logs: adding to list (25)
+0201.393 (0) finding files: 2019: adding to list (26)
+0201.394 (0) finding files: 2018: adding to list (27)
+0201.394 (0) finding files: elementor: adding to list (28)
+0201.394 (0) finding files: 2021: adding to list (29)
+0201.395 (0) finding files: 2022: adding to list (30)
+0201.395 (0) finding files: 2020: adding to list (31)
+0201.396 (0) finding files: elements: adding to list (32)
+0201.396 (0) finding files: 2023: adding to list (33)
+0201.397 (0) finding files: 2025: adding to list (34)
+0201.397 (0) finding files: 2024: adding to list (35)
+0201.398 (0) finding files: cleantalk_fw_files_for_blog_1: adding to list (36)
+0201.399 (0) finding files: 2026: adding to list (37)
+0201.399 (0) Beginning creation of dump of uploads (split every: 400 MB)
+0202.584 (0) Total entities for the zip file: 88 directories, 11976 files (0 skipped as non-modified), 660.6 MB
+0202.586 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 100 files added (on-disk size: 0 KB)
+0202.588 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 200 files added (on-disk size: 0 KB)
+0202.589 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 300 files added (on-disk size: 0 KB)
+0202.590 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 400 files added (on-disk size: 0 KB)
+0202.591 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 500 files added (on-disk size: 0 KB)
+0202.593 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 600 files added (on-disk size: 0 KB)
+0202.594 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 25 MB added on this batch (25.2 MB, 11976 files batched, 681 (681) added so far); re-opening (prior size: 0 KB)
+0211.862 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: size is now: 19.90 MB
+0211.864 (0) A useful amount of data was added after this amount of zip processing: 11.3 s (normalised: 11.2 s, rate: 2280.3 KB/s)
+0211.866 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 700 files added (on-disk size: 20418.2 KB)
+0211.867 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 800 files added (on-disk size: 20418.2 KB)
+0211.868 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 900 files added (on-disk size: 20418.2 KB)
+0211.869 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 1000 files added (on-disk size: 20418.2 KB)
+0211.870 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 1100 files added (on-disk size: 20418.2 KB)
+0211.871 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 25 MB added on this batch (25 MB, 11976 files batched, 479 (1160) added so far); re-opening (prior size: 20418.2 KB)
+0226.066 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: size is now: 45.10 MB
+0226.069 (0) A useful amount of data was added after this amount of zip processing: 14.5 s (normalised: 14.5 s, rate: 1764.6 KB/s)
+0226.070 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 1200 files added (on-disk size: 46141.7 KB)
+0226.072 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 1300 files added (on-disk size: 46141.7 KB)
+0226.073 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 1400 files added (on-disk size: 46141.7 KB)
+0226.074 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 1500 files added (on-disk size: 46141.7 KB)
+0226.076 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 1600 files added (on-disk size: 46141.7 KB)
+0226.077 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 25 MB added on this batch (25.1 MB, 11976 files batched, 476 (1636) added so far); re-opening (prior size: 46141.7 KB)
+0245.309 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: size is now: 70.20 MB
+0245.311 (0) A useful amount of data was added after this amount of zip processing: 19.8 s (normalised: 19.7 s, rate: 1299.5 KB/s)
+0245.312 (0) Performance is good - will increase the amount of data we attempt to batch (time=19.767585039139, normalised_time=19.699525996364, max_time=245.3113861084, data points known=1, old_max_bytes=26214400, new_max_bytes=195863315)
+0245.314 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 1700 files added (on-disk size: 71914.5 KB)
+0245.315 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 1800 files added (on-disk size: 71914.5 KB)
+0245.316 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 1900 files added (on-disk size: 71914.5 KB)
+0245.317 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 2000 files added (on-disk size: 71914.5 KB)
+0245.318 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 2100 files added (on-disk size: 71914.5 KB)
+0245.320 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 2200 files added (on-disk size: 71914.5 KB)
+0245.321 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 2300 files added (on-disk size: 71914.5 KB)
+0245.322 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 2400 files added (on-disk size: 71914.5 KB)
+0245.323 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 2500 files added (on-disk size: 71914.5 KB)
+0245.324 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 2600 files added (on-disk size: 71914.5 KB)
+0245.325 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (57.6 MB, 11976 files batched, 1001 (2637) added so far); re-opening (prior size: 71914.5 KB)
+0270.570 (0) The time we have been running (270.6) is approaching the resumption interval (300) - increasing resumption interval to 301
+0276.578 (0) The time we have been running (276.6) is approaching the resumption interval (301) - increasing resumption interval to 307
+0282.563 (0) The time we have been running (282.6) is approaching the resumption interval (307) - increasing resumption interval to 313
+0282.837 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: size is now: 128.00 MB
+0282.840 (0) The scheduled resumption is within 45 seconds - will reschedule
+0282.842 (0) Rescheduling resumption 1: moving to 358 seconds from now (1768996534)
+0282.844 (0) To decrease the likelihood of overlaps, increasing resumption interval to: 313 + 45 = 358
+0282.845 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 2700 files added (on-disk size: 131091.5 KB)
+0282.846 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 2800 files added (on-disk size: 131091.5 KB)
+0282.847 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 2900 files added (on-disk size: 131091.5 KB)
+0282.848 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 3000 files added (on-disk size: 131091.5 KB)
+0282.850 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 3100 files added (on-disk size: 131091.5 KB)
+0282.851 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 3200 files added (on-disk size: 131091.5 KB)
+0282.852 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 3300 files added (on-disk size: 131091.5 KB)
+0282.853 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 3400 files added (on-disk size: 131091.5 KB)
+0282.855 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 3500 files added (on-disk size: 131091.5 KB)
+0282.856 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 3600 files added (on-disk size: 131091.5 KB)
+0282.857 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (66.3 MB, 11976 files batched, 1001 (3638) added so far); re-opening (prior size: 131091.5 KB)
+0331.549 (0) The time we have been running (331.5) is approaching the resumption interval (358) - increasing resumption interval to 362
+0335.376 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: size is now: 194.50 MB
+0335.379 (0) The time we have been running (335.4) is approaching the resumption interval (362) - increasing resumption interval to 366
+0335.380 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 3700 files added (on-disk size: 199131.5 KB)
+0335.382 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 3800 files added (on-disk size: 199131.5 KB)
+0335.383 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 3900 files added (on-disk size: 199131.5 KB)
+0335.384 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 4000 files added (on-disk size: 199131.5 KB)
+0335.385 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 4100 files added (on-disk size: 199131.5 KB)
+0335.386 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 4200 files added (on-disk size: 199131.5 KB)
+0335.387 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 4300 files added (on-disk size: 199131.5 KB)
+0335.389 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 4400 files added (on-disk size: 199131.5 KB)
+0335.390 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 4500 files added (on-disk size: 199131.5 KB)
+0335.391 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 4600 files added (on-disk size: 199131.5 KB)
+0335.392 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (81.2 MB, 11976 files batched, 1001 (4639) added so far); re-opening (prior size: 199131.5 KB)
+0374.182 (0) The time we have been running (374.2) is approaching the resumption interval (366) - increasing resumption interval to 405
+0379.560 (0) The time we have been running (379.6) is approaching the resumption interval (405) - increasing resumption interval to 410
+0388.320 (0) The time we have been running (388.3) is approaching the resumption interval (410) - increasing resumption interval to 419
+0393.554 (0) The time we have been running (393.6) is approaching the resumption interval (419) - increasing resumption interval to 424
+0399.574 (0) The time we have been running (399.6) is approaching the resumption interval (424) - increasing resumption interval to 430
+0405.560 (0) The time we have been running (405.6) is approaching the resumption interval (430) - increasing resumption interval to 436
+0407.161 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: size is now: 275.80 MB
+0407.164 (0) The time we have been running (407.2) is approaching the resumption interval (436) - increasing resumption interval to 438
+0407.166 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 4700 files added (on-disk size: 282446.8 KB)
+0407.167 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 4800 files added (on-disk size: 282446.8 KB)
+0407.169 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 4900 files added (on-disk size: 282446.8 KB)
+0407.170 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 5000 files added (on-disk size: 282446.8 KB)
+0407.171 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 5100 files added (on-disk size: 282446.8 KB)
+0407.173 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 5200 files added (on-disk size: 282446.8 KB)
+0407.174 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 5300 files added (on-disk size: 282446.8 KB)
+0407.175 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 5400 files added (on-disk size: 282446.8 KB)
+0407.176 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 5500 files added (on-disk size: 282446.8 KB)
+0407.177 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 5600 files added (on-disk size: 282446.8 KB)
+0407.178 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (77.8 MB, 11976 files batched, 1001 (5640) added so far); re-opening (prior size: 282446.8 KB)
+0462.202 (0) The time we have been running (462.2) is approaching the resumption interval (438) - increasing resumption interval to 493
+0467.557 (0) The time we have been running (467.6) is approaching the resumption interval (493) - increasing resumption interval to 498
+0476.049 (0) The time we have been running (476) is approaching the resumption interval (498) - increasing resumption interval to 507
+0481.566 (0) The time we have been running (481.6) is approaching the resumption interval (507) - increasing resumption interval to 512
+0487.578 (0) The time we have been running (487.6) is approaching the resumption interval (512) - increasing resumption interval to 518
+0493.596 (0) The time we have been running (493.6) is approaching the resumption interval (518) - increasing resumption interval to 524
+0493.827 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: size is now: 353.60 MB
+0493.830 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 5700 files added (on-disk size: 362105.7 KB)
+0493.832 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 5800 files added (on-disk size: 362105.7 KB)
+0493.833 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 5900 files added (on-disk size: 362105.7 KB)
+0493.834 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 6000 files added (on-disk size: 362105.7 KB)
+0493.835 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.tmp: 6100 files added (on-disk size: 362105.7 KB)
+0493.836 (0) Adding batch to zip file (UpdraftPlus_BinZip): possibly approaching split limit (43.4 MB, 559 (6199) files added so far); last ratio: 0.9997; re-opening (prior size: 362105.7 KB)
+0565.015 (0) The time we have been running (565) is approaching the resumption interval (524) - increasing resumption interval to 596
+0570.812 (0) The time we have been running (570.8) is approaching the resumption interval (596) - increasing resumption interval to 601
+0576.640 (0) The time we have been running (576.6) is approaching the resumption interval (601) - increasing resumption interval to 607
+0582.087 (0) The time we have been running (582.1) is approaching the resumption interval (607) - increasing resumption interval to 613
+0582.088 (0) Zip size is at/near split limit (397.1 MB / 400 MB) - bumping index (from: 0)
+0584.547 (0) Creating zip file manifest (backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.list-temp.tmp)
+0584.567 (0) Successfully created zip file manifest (size: 362028)
+0584.571 (0) The time we have been running (584.6) is approaching the resumption interval (613) - increasing resumption interval to 615
+0584.573 (0) Created uploads zip (0) - 406659.5 KB in 380.7 s (1068.3 KB/s) (checksums: sha1: a22d0c10ee8e4d5685b61e823ade922b93f2457b, sha256: 35baf5b66977149efa806729469d6546dae7294ee6d8f2dd930107cabdca8517)
+0584.579 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0584.580 (0) No remote despatch: user chose no remote backup service
+0584.581 (0) Recording as successfully uploaded: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip
+0584.582 (0) Deleting zip manifest (backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip.list.tmp)
+0584.583 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0584.584 (0) Number of backup sets in history: 0; groups (db): 1
+0584.585 (0) Number of backup sets in history: 0; groups (files): 1
+0584.585 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0584.589 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 2.0 seconds have passed since the last write (0.2 MB, 1 (6200) files added so far); re-opening (prior size: 0 KB)
+0584.599 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: size is now: 0.20 MB
+0584.601 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 6200 files added (on-disk size: 175.4 KB)
+0584.602 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 6300 files added (on-disk size: 175.4 KB)
+0584.603 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 6400 files added (on-disk size: 175.4 KB)
+0584.605 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 6500 files added (on-disk size: 175.4 KB)
+0584.607 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 6600 files added (on-disk size: 175.4 KB)
+0584.611 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 6700 files added (on-disk size: 175.4 KB)
+0584.612 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 6800 files added (on-disk size: 175.4 KB)
+0584.614 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 6900 files added (on-disk size: 175.4 KB)
+0584.615 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 7000 files added (on-disk size: 175.4 KB)
+0584.618 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 7100 files added (on-disk size: 175.4 KB)
+0584.619 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 7200 files added (on-disk size: 175.4 KB)
+0584.620 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (42.7 MB, 11976 files batched, 1001 (7201) added so far); re-opening (prior size: 175.4 KB)
+0590.568 (0) The time we have been running (590.6) is approaching the resumption interval (615) - increasing resumption interval to 621
+0596.567 (0) The time we have been running (596.6) is approaching the resumption interval (621) - increasing resumption interval to 627
+0601.012 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: size is now: 42.50 MB
+0601.015 (0) The time we have been running (601) is approaching the resumption interval (627) - increasing resumption interval to 632
+0601.016 (0) The scheduled resumption is within 45 seconds - will reschedule
+0601.017 (0) Rescheduling resumption 1: moving to 677 seconds from now (1768997171)
+0601.019 (0) To decrease the likelihood of overlaps, increasing resumption interval to: 632 + 45 = 677
+0601.021 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 7300 files added (on-disk size: 43550.9 KB)
+0601.023 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 7400 files added (on-disk size: 43550.9 KB)
+0601.024 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 7500 files added (on-disk size: 43550.9 KB)
+0601.026 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 7600 files added (on-disk size: 43550.9 KB)
+0601.028 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 7700 files added (on-disk size: 43550.9 KB)
+0601.031 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 7800 files added (on-disk size: 43550.9 KB)
+0601.032 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 7900 files added (on-disk size: 43550.9 KB)
+0601.033 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 8000 files added (on-disk size: 43550.9 KB)
+0601.035 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 8100 files added (on-disk size: 43550.9 KB)
+0601.036 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 8200 files added (on-disk size: 43550.9 KB)
+0601.037 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (33.3 MB, 11976 files batched, 1001 (8202) added so far); re-opening (prior size: 43550.9 KB)
+0623.123 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: size is now: 75.30 MB
+0623.126 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 8300 files added (on-disk size: 77069.1 KB)
+0623.127 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 8400 files added (on-disk size: 77069.1 KB)
+0623.129 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 8500 files added (on-disk size: 77069.1 KB)
+0623.130 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 8600 files added (on-disk size: 77069.1 KB)
+0623.131 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 8700 files added (on-disk size: 77069.1 KB)
+0623.132 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 8800 files added (on-disk size: 77069.1 KB)
+0623.133 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 8900 files added (on-disk size: 77069.1 KB)
+0623.134 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 9000 files added (on-disk size: 77069.1 KB)
+0623.136 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 9100 files added (on-disk size: 77069.1 KB)
+0623.138 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 9200 files added (on-disk size: 77069.1 KB)
+0623.139 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (36.9 MB, 11976 files batched, 1001 (9203) added so far); re-opening (prior size: 77069.1 KB)
+0649.558 (0) The time we have been running (649.6) is approaching the resumption interval (677) - increasing resumption interval to 680
+0653.341 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: size is now: 112.40 MB
+0653.347 (0) The time we have been running (653.3) is approaching the resumption interval (680) - increasing resumption interval to 684
+0653.350 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 9300 files added (on-disk size: 115060.9 KB)
+0653.352 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 9400 files added (on-disk size: 115060.9 KB)
+0653.353 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 9500 files added (on-disk size: 115060.9 KB)
+0653.355 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 9600 files added (on-disk size: 115060.9 KB)
+0653.356 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 9700 files added (on-disk size: 115060.9 KB)
+0653.358 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 9800 files added (on-disk size: 115060.9 KB)
+0653.360 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 9900 files added (on-disk size: 115060.9 KB)
+0653.361 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 10000 files added (on-disk size: 115060.9 KB)
+0653.362 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 10100 files added (on-disk size: 115060.9 KB)
+0653.364 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 10200 files added (on-disk size: 115060.9 KB)
+0653.364 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (41.9 MB, 11976 files batched, 1001 (10204) added so far); re-opening (prior size: 115060.9 KB)
+0675.744 (0) The time we have been running (675.7) is approaching the resumption interval (684) - increasing resumption interval to 706
+0681.641 (0) The time we have been running (681.6) is approaching the resumption interval (706) - increasing resumption interval to 712
+0687.590 (0) The time we have been running (687.6) is approaching the resumption interval (712) - increasing resumption interval to 718
+0693.005 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: size is now: 154.50 MB
+0693.009 (0) The time we have been running (693) is approaching the resumption interval (718) - increasing resumption interval to 724
+0693.011 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 10300 files added (on-disk size: 158213.9 KB)
+0693.012 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 10400 files added (on-disk size: 158213.9 KB)
+0693.013 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 10500 files added (on-disk size: 158213.9 KB)
+0693.015 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 10600 files added (on-disk size: 158213.9 KB)
+0693.016 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 10700 files added (on-disk size: 158213.9 KB)
+0693.017 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 10800 files added (on-disk size: 158213.9 KB)
+0693.018 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 10900 files added (on-disk size: 158213.9 KB)
+0693.020 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 11000 files added (on-disk size: 158213.9 KB)
+0693.022 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 11100 files added (on-disk size: 158213.9 KB)
+0693.023 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 11200 files added (on-disk size: 158213.9 KB)
+0693.024 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (42.1 MB, 11976 files batched, 1001 (11205) added so far); re-opening (prior size: 158213.9 KB)
+0723.878 (0) The time we have been running (723.9) is approaching the resumption interval (724) - increasing resumption interval to 754
+0729.547 (0) The time we have been running (729.5) is approaching the resumption interval (754) - increasing resumption interval to 760
+0735.589 (0) The time we have been running (735.6) is approaching the resumption interval (760) - increasing resumption interval to 766
+0740.888 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: size is now: 196.50 MB
+0740.891 (0) The time we have been running (740.9) is approaching the resumption interval (766) - increasing resumption interval to 771
+0740.896 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 11300 files added (on-disk size: 201214 KB)
+0740.897 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 11400 files added (on-disk size: 201214 KB)
+0740.898 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 11500 files added (on-disk size: 201214 KB)
+0740.900 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 11600 files added (on-disk size: 201214 KB)
+0740.901 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 11700 files added (on-disk size: 201214 KB)
+0740.902 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 11800 files added (on-disk size: 201214 KB)
+0740.903 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: 11900 files added (on-disk size: 201214 KB)
+0780.059 (0) The time we have been running (780.1) is approaching the resumption interval (771) - increasing resumption interval to 811
+0786.815 (0) The time we have been running (786.8) is approaching the resumption interval (811) - increasing resumption interval to 817
+0792.807 (0) The time we have been running (792.8) is approaching the resumption interval (817) - increasing resumption interval to 823
+0798.555 (0) The time we have been running (798.6) is approaching the resumption interval (823) - increasing resumption interval to 829
+0804.553 (0) The time we have been running (804.5) is approaching the resumption interval (829) - increasing resumption interval to 835
+0805.207 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.tmp: size is now: 258.50 MB
+0805.209 (0) The time we have been running (805.2) is approaching the resumption interval (835) - increasing resumption interval to 836
+0805.232 (0) Creating zip file manifest (backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.list-temp.tmp)
+0805.267 (0) Successfully created zip file manifest (size: 363595)
+0806.724 (0) Created uploads zip (1) - 264710.7 KB in 222.1 s (1191.6 KB/s) (sha1: 6a914f3695d54d9f6d55c96dabf46122f0042eb1, sha256: 6b51254e06bd0676d123beb56e6f9a8b82d6630feb69b0d58211ef9b0e011b02)
+0806.729 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0806.730 (0) No remote despatch: user chose no remote backup service
+0806.731 (0) Recording as successfully uploaded: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip
+0806.738 (0) Deleting zip manifest (backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip.list.tmp)
+0806.740 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0806.742 (0) Number of backup sets in history: 0; groups (db): 1
+0806.743 (0) Number of backup sets in history: 0; groups (files): 1
+0806.743 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0806.747 (0) Beginning creation of dump of mu-plugins (split every: 400 MB)
+0806.774 (0) Total entities for the zip file: 1 directories, 2 files (0 skipped as non-modified), 0 MB
+0806.781 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-mu-plugins.zip.tmp: size is now: 0.00 MB
+0806.784 (0) The time we have been running (806.8) is approaching the resumption interval (836) - increasing resumption interval to 837
+0806.785 (0) Creating zip file manifest (backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-mu-plugins.zip.list-temp.tmp)
+0806.787 (0) Successfully created zip file manifest (size: 122)
+0806.790 (0) Created mu-plugins zip (0) - 2.5 KB in 0 s (150.5 KB/s) (sha1: 81b288b2aa5ef990321666dde3ddb5fa0a134ec5, sha256: cde65198c8c3d949b1731286237eaf9780d8396819f72e71b2d6b823210912e7)
+0806.793 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0806.793 (0) No remote despatch: user chose no remote backup service
+0806.794 (0) Recording as successfully uploaded: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-mu-plugins.zip
+0806.795 (0) Deleting zip manifest (backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-mu-plugins.zip.list.tmp)
+0806.799 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0806.800 (0) Number of backup sets in history: 0; groups (db): 1
+0806.801 (0) Number of backup sets in history: 0; groups (files): 1
+0806.801 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0806.804 (0) Beginning backup of other directories found in the content directory (index: 0)
+0806.804 (0) Exclusion option setting (others): upgrade,cache,updraft,backup*,*backups,mysql.sql,debug.log
+0806.805 (0) Looking for candidates to backup in: /home/elenalco/public_html/wp-content
+0806.805 (0) finding files: index.php: adding to list (1)
+0806.805 (0) finding files: advanced-cache.php: adding to list (2)
+0806.806 (0) finding files: upgrade: skipping: excluded by options
+0806.806 (0) finding files: wflogs: adding to list (3)
+0806.807 (0) finding files: nitropack: adding to list (4)
+0806.807 (0) finding files: mu-plugins: skipping: this is the mu-plugins directory
+0806.807 (0) finding files: plugins: skipping: this is the plugins directory
+0806.808 (0) finding files: upgrade-temp-backup: adding to list (5)
+0806.808 (0) finding files: languages: adding to list (6)
+0806.809 (0) finding files: wp-rocket-config: adding to list (7)
+0806.809 (0) finding files: uploads: skipping: this is the uploads directory
+0806.810 (0) finding files: themes: skipping: this is the themes directory
+0806.810 (0) finding files: uploads.old: adding to list (8)
+0806.810 (0) finding files: cache: skipping: excluded by options
+0806.811 (0) finding files: updraft: skipping: this is the updraft directory
+0806.838 (0) Total entities for the zip file: 28 directories, 488 files (0 skipped as non-modified), 37 MB
+0806.840 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-others.zip.tmp: 100 files added (on-disk size: 0 KB)
+0806.842 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-others.zip.tmp: 200 files added (on-disk size: 0 KB)
+0806.843 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-others.zip.tmp: 300 files added (on-disk size: 0 KB)
+0806.844 (0) Zip: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-others.zip.tmp: 400 files added (on-disk size: 0 KB)
+0812.638 (0) The time we have been running (812.6) is approaching the resumption interval (837) - increasing resumption interval to 843
+0817.265 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-others.zip.tmp: size is now: 20.90 MB
+0817.268 (0) The time we have been running (817.3) is approaching the resumption interval (843) - increasing resumption interval to 848
+0817.271 (0) Creating zip file manifest (backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-others.zip.list-temp.tmp)
+0817.274 (0) Successfully created zip file manifest (size: 33209)
+0817.412 (0) Created others zip (0) - 21439.7 KB in 10.6 s (2026.1 KB/s) (sha1: 9703e88ccdfd4d0e16e9667c84bdce843f20ad03, sha256: e1e4e8224e0dcacde13a66c022d8559640563f9ecb9f822301a507b5951a0553)
+0817.414 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0817.415 (0) No remote despatch: user chose no remote backup service
+0817.415 (0) Recording as successfully uploaded: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-others.zip
+0817.417 (0) Deleting zip manifest (backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-others.zip.list.tmp)
+0817.418 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0817.419 (0) Number of backup sets in history: 0; groups (db): 1
+0817.419 (0) Number of backup sets in history: 0; groups (files): 1
+0817.420 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0817.425 (0) Saving backup status to database (elements: 11)
+0817.426 (0) Beginning creation of database dump (WordPress DB)
+0817.427 (0) SQL compatibility mode is: NO_ZERO_IN_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION
+0817.428 (0) Testing potential mysqldump binary: /usr/bin/mysqldump
+0818.718 (0) Output: /*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;\n/*!40103 SET TIME_ZONE='+00:00' */;\n/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;\n/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;\n/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;\n/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;\nDROP TABLE IF EXISTS `wpug_options`;\n/*!40101 SET @saved_cs_client     = @@character_set_client */;\n/*!50503 SET character_set_client = utf8mb4 */ (truncated - 1430 bytes total)
+0818.723 (0) Working binary mysqldump found: /usr/bin/mysqldump
+0818.748 (0) Table wpug_options: Total expected rows (via COUNT): 723
+0818.799 (0) Table wpug_options: Rows added in this batch (next record: 345170): 719 (uncompressed bytes in this segment=1578606) in 0.06 seconds
+0818.805 (0) The time we have been running (818.8) is approaching the resumption interval (848) - increasing resumption interval to 849
+0818.810 (0) Table wpug_options: finishing file(s) (2, 276.9 KB)
+0818.817 (0) Table wpug_users: Total expected rows (via COUNT): 2
+0818.818 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0818.823 (0) Table wpug_users: Rows added in this batch (next record: 8): 2 (uncompressed bytes in this segment=1265) in 0.01 seconds
+0818.829 (0) Table wpug_users: finishing file(s) (2, 0.6 KB)
+0818.836 (0) Table wpug_usermeta: Total expected rows (via COUNT): 65
+0818.837 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0818.839 (0) Table wpug_usermeta: Rows added in this batch (next record: 325): 65 (uncompressed bytes in this segment=6761) in 0.01 seconds
+0818.844 (0) Table wpug_usermeta: finishing file(s) (2, 2.4 KB)
+0818.851 (0) Table wpug_actionscheduler_actions: Total expected rows (via COUNT): 197
+0818.851 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0818.855 (0) Table wpug_actionscheduler_actions: Rows added in this batch (next record: 45967): 197 (uncompressed bytes in this segment=72075) in 0.01 seconds
+0818.864 (0) Table wpug_actionscheduler_actions: finishing file(s) (2, 7.5 KB)
+0818.869 (0) Table wpug_actionscheduler_claims: Total expected rows (via COUNT): 2
+0818.874 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0818.886 (0) Table wpug_actionscheduler_claims: Rows added in this batch (next record: 16994): 2 (uncompressed bytes in this segment=748) in 0.02 seconds
+0818.902 (0) Table wpug_actionscheduler_claims: finishing file(s) (2, 0.4 KB)
+0818.907 (0) Table wpug_actionscheduler_groups: Total expected rows (via COUNT): 5
+0818.907 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0818.908 (0) Table wpug_actionscheduler_groups: Rows added in this batch (next record: 5): 5 (uncompressed bytes in this segment=794) in 0.00 seconds
+0818.911 (0) Table wpug_actionscheduler_groups: finishing file(s) (2, 0.4 KB)
+0818.915 (0) Table wpug_actionscheduler_logs: Total expected rows (via COUNT): 585
+0818.919 (0) Table wpug_actionscheduler_logs: Rows added in this batch (next record: 134979): 585 (uncompressed bytes in this segment=56292) in 0.01 seconds
+0818.923 (0) Table wpug_actionscheduler_logs: finishing file(s) (2, 5.6 KB)
+0818.929 (0) Table wpug_commentmeta: Total expected rows (via COUNT): 0
+0818.930 (0) Table wpug_commentmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=596) in 0.00 seconds
+0818.933 (0) Table wpug_commentmeta: finishing file(s) (2, 0.4 KB)
+0818.937 (0) Table wpug_comments: Total expected rows (via COUNT): 0
+0818.939 (0) Table wpug_comments: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1418) in 0.00 seconds
+0818.941 (0) Table wpug_comments: finishing file(s) (2, 0.5 KB)
+0818.951 (0) Table wpug_e_notes: Total expected rows (via COUNT): 0
+0818.952 (0) Table wpug_e_notes: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=2061) in 0.01 seconds
+0818.955 (0) Table wpug_e_notes: finishing file(s) (2, 0.8 KB)
+0818.960 (0) Table wpug_e_notes_users_relations: Total expected rows (via COUNT): 0
+0818.961 (0) Table wpug_e_notes_users_relations: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=883) in 0.00 seconds
+0818.963 (0) Table wpug_e_notes_users_relations: finishing file(s) (2, 0.4 KB)
+0818.969 (0) Table wpug_links: Total expected rows (via COUNT): 0
+0818.970 (0) Table wpug_links: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1000) in 0.00 seconds
+0818.973 (0) Table wpug_links: finishing file(s) (2, 0.4 KB)
+0818.975 (0) Table wpug_postmeta: Total expected rows (approximate): 19059
+0819.946 (0) Table wpug_postmeta: binary mysqldump finished (writes: 83, bytes 52472677, return code 0) in 0.97 seconds
+0819.952 (0) The time we have been running (819.9) is approaching the resumption interval (849) - increasing resumption interval to 850
+0819.954 (0) Table wpug_postmeta: finishing file(s) (1, 4111.2 KB)
+0819.998 (0) Table wpug_posts: Total expected rows (approximate): 1734
+0820.144 (0) Table wpug_posts: Rows added in this batch (next record: 2834): 2349 (uncompressed bytes in this segment=9851599) in 0.19 seconds
+0820.149 (0) The time we have been running (820.1) is approaching the resumption interval (850) - increasing resumption interval to 851
+0820.152 (0) Table wpug_posts: finishing file(s) (2, 336.8 KB)
+0820.156 (0) Table wpug_term_relationships: Total expected rows (approximate): 225
+0820.158 (0) Table wpug_term_relationships: Rows added in this batch (next record: 100000): 231 (uncompressed bytes in this segment=4059) in 0.00 seconds
+0820.161 (0) Table wpug_term_relationships: finishing file(s) (2, 1 KB)
+0820.166 (0) Table wpug_term_taxonomy: Total expected rows (via COUNT): 36
+0820.166 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0820.168 (0) Table wpug_term_taxonomy: Rows added in this batch (next record: 37): 36 (uncompressed bytes in this segment=2748) in 0.01 seconds
+0820.172 (0) Table wpug_term_taxonomy: finishing file(s) (2, 0.9 KB)
+0820.177 (0) Table wpug_termmeta: Total expected rows (via COUNT): 2
+0820.178 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0820.179 (0) Table wpug_termmeta: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=1119) in 0.00 seconds
+0820.183 (0) Table wpug_termmeta: finishing file(s) (2, 0.5 KB)
+0820.187 (0) Table wpug_terms: Total expected rows (via COUNT): 36
+0820.188 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0820.189 (0) Table wpug_terms: Rows added in this batch (next record: 37): 36 (uncompressed bytes in this segment=2214) in 0.00 seconds
+0820.193 (0) Table wpug_terms: finishing file(s) (2, 0.9 KB)
+0820.202 (0) Table wpug_wpr_above_the_fold: Total expected rows (via COUNT): 82
+0820.202 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0820.205 (0) Table wpug_wpr_above_the_fold: Rows added in this batch (next record: 131): 82 (uncompressed bytes in this segment=75826) in 0.01 seconds
+0820.209 (0) Table wpug_wpr_above_the_fold: finishing file(s) (2, 4.4 KB)
+0820.213 (0) Table wpug_wpr_rocket_cache: Total expected rows (via COUNT): 66
+0820.214 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0820.215 (0) Table wpug_wpr_rocket_cache: Rows added in this batch (next record: 137): 66 (uncompressed bytes in this segment=12753) in 0.00 seconds
+0820.218 (0) Table wpug_wpr_rocket_cache: finishing file(s) (2, 2.1 KB)
+0820.225 (0) Table wpug_wpr_rucss_used_css: Total expected rows (via COUNT): 0
+0820.228 (0) Table wpug_wpr_rucss_used_css: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1631) in 0.01 seconds
+0820.232 (0) Table wpug_wpr_rucss_used_css: finishing file(s) (2, 0.6 KB)
+0820.233 (0) Skipping table (lacks our prefix (wpug_)): wp_commentmeta
+0820.233 (0) Skipping table (lacks our prefix (wpug_)): wp_comments
+0820.234 (0) Skipping table (lacks our prefix (wpug_)): wp_links
+0820.235 (0) Skipping table (lacks our prefix (wpug_)): wp_options
+0820.235 (0) Skipping table (lacks our prefix (wpug_)): wp_postmeta
+0820.235 (0) Skipping table (lacks our prefix (wpug_)): wp_posts
+0820.236 (0) Skipping table (lacks our prefix (wpug_)): wp_term_relationships
+0820.237 (0) Skipping table (lacks our prefix (wpug_)): wp_term_taxonomy
+0820.237 (0) Skipping table (lacks our prefix (wpug_)): wp_termmeta
+0820.238 (0) Skipping table (lacks our prefix (wpug_)): wp_terms
+0820.238 (0) Skipping table (lacks our prefix (wpug_)): wp_usermeta
+0820.239 (0) Skipping table (lacks our prefix (wpug_)): wp_users
+0820.243 (0) Table wpug_cartflows_ca_cart_abandonment: Total expected rows (approximate): 4
+0820.245 (0) Table wpug_cartflows_ca_cart_abandonment: Rows added in this batch (next record: 1000): 4 (uncompressed bytes in this segment=7673) in 0.00 seconds
+0820.249 (0) Table wpug_cartflows_ca_cart_abandonment: finishing file(s) (2, 1.7 KB)
+0820.253 (0) Table wpug_cartflows_ca_email_history: Total expected rows (via COUNT): 0
+0820.255 (0) Table wpug_cartflows_ca_email_history: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1169) in 0.00 seconds
+0820.259 (0) Table wpug_cartflows_ca_email_history: finishing file(s) (2, 0.5 KB)
+0820.270 (0) Table wpug_cartflows_ca_email_templates: Total expected rows (via COUNT): 3
+0820.271 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0820.272 (0) Table wpug_cartflows_ca_email_templates: Rows added in this batch (next record: 3): 3 (uncompressed bytes in this segment=2745) in 0.01 seconds
+0820.275 (0) Table wpug_cartflows_ca_email_templates: finishing file(s) (2, 1.2 KB)
+0820.281 (0) Table wpug_cartflows_ca_email_templates_meta: Total expected rows (via COUNT): 15
+0820.282 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0820.283 (0) Table wpug_cartflows_ca_email_templates_meta: Rows added in this batch (next record: 15): 15 (uncompressed bytes in this segment=1576) in 0.01 seconds
+0820.287 (0) Table wpug_cartflows_ca_email_templates_meta: finishing file(s) (2, 0.6 KB)
+0820.291 (0) Table wpug_cleantalk_ac_log: Total expected rows (approximate): 0
+0820.294 (0) Table wpug_cleantalk_ac_log: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=527) in 0.00 seconds
+0820.297 (0) Table wpug_cleantalk_ac_log: finishing file(s) (2, 0.3 KB)
+0820.302 (0) Table wpug_cleantalk_connection_reports: Total expected rows (via COUNT): 0
+0820.304 (0) Table wpug_cleantalk_connection_reports: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=712) in 0.00 seconds
+0820.308 (0) Table wpug_cleantalk_connection_reports: finishing file(s) (2, 0.4 KB)
+0820.310 (0) Table wpug_cleantalk_sessions: Total expected rows (approximate): 43868
+0820.780 (0) Table wpug_cleantalk_sessions: binary mysqldump finished (writes: 40, bytes 11396962, return code 0) in 0.47 seconds
+0820.783 (0) Table wpug_cleantalk_sessions: finishing file(s) (1, 3812.4 KB)
+0820.789 (0) Table wpug_cleantalk_sfw: Total expected rows (via COUNT): 0
+0820.789 (0) Table wpug_cleantalk_sfw: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=568) in 0.00 seconds
+0820.792 (0) Table wpug_cleantalk_sfw: finishing file(s) (2, 0.3 KB)
+0820.795 (0) Table wpug_cleantalk_sfw_logs: Total expected rows (approximate): 0
+0820.796 (0) Table wpug_cleantalk_sfw_logs: Rows added in this batch (next record: 1000): 1 (uncompressed bytes in this segment=1367) in 0.00 seconds
+0820.798 (0) Table wpug_cleantalk_sfw_logs: finishing file(s) (2, 0.7 KB)
+0820.802 (0) Table wpug_cleantalk_sfw_personal: Total expected rows (via COUNT): 4
+0820.802 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0820.803 (0) Table wpug_cleantalk_sfw_personal: Rows added in this batch (next record: 4): 4 (uncompressed bytes in this segment=792) in 0.00 seconds
+0820.806 (0) Table wpug_cleantalk_sfw_personal: finishing file(s) (2, 0.4 KB)
+0820.810 (0) Table wpug_cleantalk_spamscan_logs: Total expected rows (via COUNT): 0
+0820.812 (0) Table wpug_cleantalk_spamscan_logs: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=662) in 0.00 seconds
+0820.814 (0) Table wpug_cleantalk_spamscan_logs: finishing file(s) (2, 0.3 KB)
+0820.818 (0) Table wpug_cleantalk_ua_bl: Total expected rows (via COUNT): 1
+0820.821 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0820.824 (0) Table wpug_cleantalk_ua_bl: Rows added in this batch (next record: 0): 1 (uncompressed bytes in this segment=570) in 0.01 seconds
+0820.827 (0) Table wpug_cleantalk_ua_bl: finishing file(s) (2, 0.3 KB)
+0820.832 (0) Table wpug_cleantalk_wc_spam_orders: Total expected rows (via COUNT): 0
+0820.834 (0) Table wpug_cleantalk_wc_spam_orders: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=513) in 0.00 seconds
+0820.838 (0) Table wpug_cleantalk_wc_spam_orders: finishing file(s) (2, 0.3 KB)
+0820.847 (0) Table wpug_db7_forms: Total expected rows (via COUNT): 70
+0820.847 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0820.850 (0) Table wpug_db7_forms: Rows added in this batch (next record: 174): 70 (uncompressed bytes in this segment=109836) in 0.01 seconds
+0820.854 (0) Table wpug_db7_forms: finishing file(s) (2, 22.3 KB)
+0820.859 (0) Table wpug_e_events: Total expected rows (via COUNT): 0
+0820.861 (0) Table wpug_e_events: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=548) in 0.01 seconds
+0820.864 (0) Table wpug_e_events: finishing file(s) (2, 0.4 KB)
+0820.870 (0) Table wpug_e_submissions: Total expected rows (via COUNT): 185
+0820.870 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0820.876 (0) Table wpug_e_submissions: Rows added in this batch (next record: 185): 185 (uncompressed bytes in this segment=105064) in 0.01 seconds
+0820.879 (0) Table wpug_e_submissions: finishing file(s) (2, 17 KB)
+0820.884 (0) Table wpug_e_submissions_actions_log: Total expected rows (via COUNT): 438
+0820.884 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0820.890 (0) Table wpug_e_submissions_actions_log: Rows added in this batch (next record: 438): 438 (uncompressed bytes in this segment=67514) in 0.01 seconds
+0820.892 (0) Table wpug_e_submissions_actions_log: finishing file(s) (2, 6 KB)
+0820.900 (0) Table wpug_e_submissions_values: Total expected rows (via COUNT): 1166
+0820.905 (0) Table wpug_e_submissions_values: Rows added in this batch (next record: 1166): 1166 (uncompressed bytes in this segment=88103) in 0.01 seconds
+0820.909 (0) Table wpug_e_submissions_values: finishing file(s) (2, 17.6 KB)
+0820.913 (0) Table wpug_hfcm_scripts: Total expected rows (via COUNT): 4
+0820.914 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0820.915 (0) Table wpug_hfcm_scripts: Rows added in this batch (next record: 4): 4 (uncompressed bytes in this segment=12153) in 0.01 seconds
+0820.918 (0) Table wpug_hfcm_scripts: finishing file(s) (2, 3.3 KB)
+0820.924 (0) Table wpug_imagify_files: Total expected rows (via COUNT): 0
+0820.926 (0) Table wpug_imagify_files: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1499) in 0.01 seconds
+0820.929 (0) Table wpug_imagify_files: finishing file(s) (2, 0.6 KB)
+0820.933 (0) Table wpug_imagify_folders: Total expected rows (via COUNT): 0
+0820.934 (0) Table wpug_imagify_folders: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=647) in 0.00 seconds
+0820.937 (0) Table wpug_imagify_folders: finishing file(s) (2, 0.4 KB)
+0820.944 (0) Table wpug_leader_logs: Total expected rows (via COUNT): 68
+0820.944 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0820.947 (0) Table wpug_leader_logs: Rows added in this batch (next record: 68): 68 (uncompressed bytes in this segment=151129) in 0.01 seconds
+0820.953 (0) Table wpug_leader_logs: finishing file(s) (2, 8.7 KB)
+0820.958 (0) Table wpug_pmxi_files: Total expected rows (via COUNT): 1
+0820.959 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0820.960 (0) Table wpug_pmxi_files: Rows added in this batch (next record: 2): 1 (uncompressed bytes in this segment=842) in 0.00 seconds
+0820.962 (0) Table wpug_pmxi_files: finishing file(s) (2, 0.5 KB)
+0820.966 (0) Table wpug_pmxi_hash: Total expected rows (approximate): 16
+0820.969 (0) Table wpug_pmxi_hash: Rows added in this batch (next record: 1000): 16 (uncompressed bytes in this segment=1502) in 0.00 seconds
+0820.971 (0) Table wpug_pmxi_hash: finishing file(s) (2, 0.8 KB)
+0820.976 (0) Table wpug_pmxi_history: Total expected rows (via COUNT): 1
+0820.976 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0820.978 (0) Table wpug_pmxi_history: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=910) in 0.00 seconds
+0820.980 (0) Table wpug_pmxi_history: finishing file(s) (2, 0.5 KB)
+0820.984 (0) Table wpug_pmxi_images: Total expected rows (via COUNT): 42
+0820.985 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0820.986 (0) Table wpug_pmxi_images: Rows added in this batch (next record: 42): 42 (uncompressed bytes in this segment=3540) in 0.00 seconds
+0820.988 (0) Table wpug_pmxi_images: finishing file(s) (2, 1.1 KB)
+0820.995 (0) Table wpug_pmxi_imports: Total expected rows (via COUNT): 1
+0820.995 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0820.997 (0) Table wpug_pmxi_imports: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=26658) in 0.01 seconds
+0821.000 (0) Table wpug_pmxi_imports: finishing file(s) (2, 6 KB)
+0821.004 (0) Table wpug_pmxi_posts: Total expected rows (via COUNT): 16
+0821.005 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0821.006 (0) Table wpug_pmxi_posts: Rows added in this batch (next record: 16): 16 (uncompressed bytes in this segment=1293) in 0.00 seconds
+0821.008 (0) The time we have been running (821) is approaching the resumption interval (851) - increasing resumption interval to 852
+0821.010 (0) Table wpug_pmxi_posts: finishing file(s) (2, 0.6 KB)
+0821.015 (0) Table wpug_pmxi_templates: Total expected rows (via COUNT): 0
+0821.017 (0) Table wpug_pmxi_templates: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=951) in 0.00 seconds
+0821.021 (0) Table wpug_pmxi_templates: finishing file(s) (2, 0.4 KB)
+0821.027 (0) Table wpug_premmerce_search_words: Total expected rows (via COUNT): 186
+0821.027 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0821.029 (0) Table wpug_premmerce_search_words: Rows added in this batch (next record: 186): 186 (uncompressed bytes in this segment=4360) in 0.01 seconds
+0821.032 (0) Table wpug_premmerce_search_words: finishing file(s) (2, 1.7 KB)
+0821.036 (0) Table wpug_redirection_404: Total expected rows (approximate): 3797
+0821.120 (0) Table wpug_redirection_404: Rows added in this batch (next record: 48438): 9340 (uncompressed bytes in this segment=1969848) in 0.09 seconds
+0821.123 (0) Table wpug_redirection_404: finishing file(s) (2, 176 KB)
+0821.128 (0) Table wpug_redirection_groups: Total expected rows (via COUNT): 2
+0821.129 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0821.131 (0) Table wpug_redirection_groups: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=970) in 0.00 seconds
+0821.136 (0) Table wpug_redirection_groups: finishing file(s) (2, 0.5 KB)
+0821.140 (0) Table wpug_redirection_items: Total expected rows (via COUNT): 3
+0821.141 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0821.142 (0) Table wpug_redirection_items: Rows added in this batch (next record: 3): 3 (uncompressed bytes in this segment=2382) in 0.00 seconds
+0821.144 (0) Table wpug_redirection_items: finishing file(s) (2, 0.8 KB)
+0821.149 (0) Table wpug_redirection_logs: Total expected rows (via COUNT): 927
+0821.162 (0) Table wpug_redirection_logs: Rows added in this batch (next record: 2590): 927 (uncompressed bytes in this segment=342015) in 0.02 seconds
+0821.165 (0) Table wpug_redirection_logs: finishing file(s) (2, 20.8 KB)
+0821.170 (0) Table wpug_redirects: Total expected rows (via COUNT): 0
+0821.171 (0) Table wpug_redirects: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=744) in 0.00 seconds
+0821.173 (0) Table wpug_redirects: finishing file(s) (2, 0.4 KB)
+0821.180 (0) Table wpug_revslider_css: Total expected rows (via COUNT): 109
+0821.181 (0) Table is relatively small; fetch_rows will thus be: 200 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0821.183 (0) Table wpug_revslider_css: Rows added in this batch (next record: 109): 109 (uncompressed bytes in this segment=91061) in 0.01 seconds
+0821.186 (0) Table wpug_revslider_css: finishing file(s) (2, 4.9 KB)
+0821.192 (0) Table wpug_revslider_css_bkp: Total expected rows (via COUNT): 47
+0821.193 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0821.194 (0) Table wpug_revslider_css_bkp: Rows added in this batch (next record: 47): 47 (uncompressed bytes in this segment=15390) in 0.01 seconds
+0821.198 (0) Table wpug_revslider_css_bkp: finishing file(s) (2, 1.8 KB)
+0821.202 (0) Table wpug_revslider_layer_animations: Total expected rows (via COUNT): 0
+0821.204 (0) Table wpug_revslider_layer_animations: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=568) in 0.00 seconds
+0821.207 (0) Table wpug_revslider_layer_animations: finishing file(s) (2, 0.3 KB)
+0821.211 (0) Table wpug_revslider_layer_animations_bkp: Total expected rows (via COUNT): 0
+0821.212 (0) Table wpug_revslider_layer_animations_bkp: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=592) in 0.00 seconds
+0821.215 (0) Table wpug_revslider_layer_animations_bkp: finishing file(s) (2, 0.3 KB)
+0821.220 (0) Table wpug_revslider_navigations: Total expected rows (via COUNT): 1
+0821.221 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0821.222 (0) Table wpug_revslider_navigations: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=2094) in 0.01 seconds
+0821.225 (0) Table wpug_revslider_navigations: finishing file(s) (2, 0.8 KB)
+0821.231 (0) Table wpug_revslider_navigations_bkp: Total expected rows (via COUNT): 0
+0821.232 (0) Table wpug_revslider_navigations_bkp: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=669) in 0.00 seconds
+0821.235 (0) Table wpug_revslider_navigations_bkp: finishing file(s) (2, 0.4 KB)
+0821.241 (0) Table wpug_revslider_sliders: Total expected rows (via COUNT): 3
+0821.242 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0821.244 (0) Table wpug_revslider_sliders: Rows added in this batch (next record: 3): 3 (uncompressed bytes in this segment=25745) in 0.01 seconds
+0821.247 (0) Table wpug_revslider_sliders: finishing file(s) (2, 4 KB)
+0821.253 (0) Table wpug_revslider_sliders_bkp: Total expected rows (via COUNT): 0
+0821.255 (0) Table wpug_revslider_sliders_bkp: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=608) in 0.01 seconds
+0821.261 (0) Table wpug_revslider_sliders_bkp: finishing file(s) (2, 0.4 KB)
+0821.274 (0) Table wpug_revslider_slides: Total expected rows (via COUNT): 8
+0821.275 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0821.280 (0) Table wpug_revslider_slides: Rows added in this batch (next record: 10): 8 (uncompressed bytes in this segment=327625) in 0.02 seconds
+0821.283 (0) Table wpug_revslider_slides: finishing file(s) (2, 17.2 KB)
+0821.289 (0) Table wpug_revslider_slides_bkp: Total expected rows (via COUNT): 0
+0821.290 (0) Table wpug_revslider_slides_bkp: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=607) in 0.00 seconds
+0821.293 (0) Table wpug_revslider_slides_bkp: finishing file(s) (2, 0.3 KB)
+0821.299 (0) Table wpug_revslider_static_slides: Total expected rows (via COUNT): 3
+0821.299 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0821.300 (0) Table wpug_revslider_static_slides: Rows added in this batch (next record: 3): 3 (uncompressed bytes in this segment=1241) in 0.01 seconds
+0821.303 (0) Table wpug_revslider_static_slides: finishing file(s) (2, 0.6 KB)
+0821.308 (0) Table wpug_revslider_static_slides_bkp: Total expected rows (via COUNT): 0
+0821.309 (0) Table wpug_revslider_static_slides_bkp: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=619) in 0.00 seconds
+0821.312 (0) Table wpug_revslider_static_slides_bkp: finishing file(s) (2, 0.3 KB)
+0821.316 (0) Table wpug_sgpb_subscribers: Total expected rows (via COUNT): 0
+0821.316 (0) Table wpug_sgpb_subscribers: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=673) in 0.00 seconds
+0821.318 (0) Table wpug_sgpb_subscribers: finishing file(s) (2, 0.4 KB)
+0821.323 (0) Table wpug_sgpb_subscription_error_log: Total expected rows (via COUNT): 0
+0821.324 (0) Table wpug_sgpb_subscription_error_log: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=636) in 0.00 seconds
+0821.326 (0) Table wpug_sgpb_subscription_error_log: finishing file(s) (2, 0.3 KB)
+0821.333 (0) Table wpug_wc_admin_note_actions: Total expected rows (via COUNT): 165
+0821.333 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0821.336 (0) Table wpug_wc_admin_note_actions: Rows added in this batch (next record: 22125): 165 (uncompressed bytes in this segment=34997) in 0.01 seconds
+0821.339 (0) Table wpug_wc_admin_note_actions: finishing file(s) (2, 5.8 KB)
+0821.346 (0) Table wpug_wc_admin_notes: Total expected rows (via COUNT): 138
+0821.346 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0821.349 (0) Table wpug_wc_admin_notes: Rows added in this batch (next record: 142): 138 (uncompressed bytes in this segment=66900) in 0.01 seconds
+0821.353 (0) Table wpug_wc_admin_notes: finishing file(s) (2, 14.7 KB)
+0821.356 (0) Table wpug_wc_category_lookup: Total expected rows (approximate): 10
+0821.359 (0) Table wpug_wc_category_lookup: Rows added in this batch (next record: 1000): 10 (uncompressed bytes in this segment=710) in 0.00 seconds
+0821.361 (0) Table wpug_wc_category_lookup: finishing file(s) (2, 0.4 KB)
+0821.366 (0) Table wpug_wc_customer_lookup: Total expected rows (via COUNT): 20
+0821.366 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0821.368 (0) Table wpug_wc_customer_lookup: Rows added in this batch (next record: 20): 20 (uncompressed bytes in this segment=3974) in 0.01 seconds
+0821.371 (0) Table wpug_wc_customer_lookup: finishing file(s) (2, 1.5 KB)
+0821.374 (0) Table wpug_wc_download_log: Total expected rows (via COUNT): 0
+0821.376 (0) Table wpug_wc_download_log: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=937) in 0.00 seconds
+0821.378 (0) Table wpug_wc_download_log: finishing file(s) (2, 0.5 KB)
+0821.382 (0) Table wpug_wc_order_coupon_lookup: Total expected rows (approximate): 0
+0821.383 (0) Table wpug_wc_order_coupon_lookup: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=736) in 0.00 seconds
+0821.385 (0) Table wpug_wc_order_coupon_lookup: finishing file(s) (2, 0.4 KB)
+0821.389 (0) Table wpug_wc_order_product_lookup: Total expected rows (via COUNT): 28
+0821.390 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0821.392 (0) Table wpug_wc_order_product_lookup: Rows added in this batch (next record: 47): 28 (uncompressed bytes in this segment=3661) in 0.01 seconds
+0821.395 (0) Table wpug_wc_order_product_lookup: finishing file(s) (2, 1.1 KB)
+0821.399 (0) Table wpug_wc_order_stats: Total expected rows (via COUNT): 24
+0821.399 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0821.401 (0) Table wpug_wc_order_stats: Rows added in this batch (next record: 2082): 24 (uncompressed bytes in this segment=3812) in 0.00 seconds
+0821.404 (0) Table wpug_wc_order_stats: finishing file(s) (2, 1.1 KB)
+0821.407 (0) Table wpug_wc_order_tax_lookup: Total expected rows (approximate): 0
+0821.409 (0) Table wpug_wc_order_tax_lookup: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=818) in 0.00 seconds
+0821.411 (0) Table wpug_wc_order_tax_lookup: finishing file(s) (2, 0.4 KB)
+0821.414 (0) Table wpug_wc_product_attributes_lookup: Total expected rows (approximate): 0
+0821.416 (0) Table wpug_wc_product_attributes_lookup: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=873) in 0.00 seconds
+0821.419 (0) Table wpug_wc_product_attributes_lookup: finishing file(s) (2, 0.4 KB)
+0821.423 (0) Table wpug_wc_product_download_directories: Total expected rows (via COUNT): 0
+0821.424 (0) Table wpug_wc_product_download_directories: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=700) in 0.00 seconds
+0821.426 (0) Table wpug_wc_product_download_directories: finishing file(s) (2, 0.4 KB)
+0821.431 (0) Table wpug_wc_product_meta_lookup: Total expected rows (via COUNT): 133
+0821.431 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0821.433 (0) Table wpug_wc_product_meta_lookup: Rows added in this batch (next record: 2134): 133 (uncompressed bytes in this segment=13900) in 0.01 seconds
+0821.435 (0) Table wpug_wc_product_meta_lookup: finishing file(s) (2, 1.6 KB)
+0821.439 (0) Table wpug_wc_rate_limits: Total expected rows (via COUNT): 0
+0821.441 (0) Table wpug_wc_rate_limits: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=711) in 0.00 seconds
+0821.443 (0) Table wpug_wc_rate_limits: finishing file(s) (2, 0.4 KB)
+0821.446 (0) Table wpug_wc_reserved_stock: Total expected rows (approximate): 0
+0821.448 (0) Table wpug_wc_reserved_stock: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=684) in 0.00 seconds
+0821.450 (0) Table wpug_wc_reserved_stock: finishing file(s) (2, 0.4 KB)
+0821.454 (0) Table wpug_wc_tax_rate_classes: Total expected rows (via COUNT): 2
+0821.455 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0821.457 (0) Table wpug_wc_tax_rate_classes: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=935) in 0.01 seconds
+0821.459 (0) Table wpug_wc_tax_rate_classes: finishing file(s) (2, 0.5 KB)
+0821.465 (0) Table wpug_wc_webhooks: Total expected rows (via COUNT): 0
+0821.467 (0) Table wpug_wc_webhooks: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1222) in 0.00 seconds
+0821.469 (0) Table wpug_wc_webhooks: finishing file(s) (2, 0.5 KB)
+0821.473 (0) Table wpug_wfblockediplog: Total expected rows (approximate): 81
+0821.475 (0) Table wpug_wfblockediplog: Rows added in this batch (next record: 1000): 81 (uncompressed bytes in this segment=5707) in 0.00 seconds
+0821.477 (0) Table wpug_wfblockediplog: finishing file(s) (2, 1.1 KB)
+0821.481 (0) Table wpug_wfblocks7: Total expected rows (via COUNT): 0
+0821.482 (0) Table wpug_wfblocks7: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=822) in 0.00 seconds
+0821.484 (0) Table wpug_wfblocks7: finishing file(s) (2, 0.4 KB)
+0821.487 (0) Table wpug_wfconfig: Total expected rows (approximate): 272
+0821.526 (0) Table wpug_wfconfig: Rows added in this batch (next record: 1000): 276 (uncompressed bytes in this segment=921621) in 0.04 seconds
+0821.530 (0) Table wpug_wfconfig: finishing file(s) (2, 448.4 KB)
+0821.533 (0) Table wpug_wfcrawlers: Total expected rows (approximate): 0
+0821.535 (0) Table wpug_wfcrawlers: Rows added in this batch (next record: 1000): 1 (uncompressed bytes in this segment=735) in 0.00 seconds
+0821.538 (0) Table wpug_wfcrawlers: finishing file(s) (2, 0.5 KB)
+0821.541 (0) Table wpug_wffilechanges: Total expected rows (approximate): 0
+0821.543 (0) Table wpug_wffilechanges: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=467) in 0.00 seconds
+0821.546 (0) Table wpug_wffilechanges: finishing file(s) (2, 0.3 KB)
+0821.547 (0) Table wpug_wffilemods: Total expected rows (approximate): 14457
+0821.699 (0) Table wpug_wffilemods: binary mysqldump finished (writes: 41, bytes 5221665, return code 0) in 0.15 seconds
+0821.702 (0) Table wpug_wffilemods: finishing file(s) (1, 1488.3 KB)
+0821.708 (0) Table wpug_wfhits: Total expected rows (via COUNT): 392
+0821.709 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0821.720 (0) Table wpug_wfhits: Rows added in this batch (next record: 11710): 392 (uncompressed bytes in this segment=579597) in 0.02 seconds
+0821.722 (0) Table wpug_wfhits: finishing file(s) (2, 32 KB)
+0821.727 (0) Table wpug_wfhoover: Total expected rows (via COUNT): 0
+0821.729 (0) Table wpug_wfhoover: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=487) in 0.00 seconds
+0821.731 (0) Table wpug_wfhoover: finishing file(s) (2, 0.3 KB)
+0821.736 (0) Table wpug_wfissues: Total expected rows (via COUNT): 19
+0821.737 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0821.739 (0) Table wpug_wfissues: Rows added in this batch (next record: 6864): 19 (uncompressed bytes in this segment=25264) in 0.01 seconds
+0821.742 (0) Table wpug_wfissues: finishing file(s) (2, 5.8 KB)
+0821.743 (0) Table wpug_wfknownfilelist: Total expected rows (approximate): 14244
+0821.804 (0) Table wpug_wfknownfilelist: binary mysqldump finished (writes: 31, bytes 2925567, return code 0) in 0.06 seconds
+0821.807 (0) Table wpug_wfknownfilelist: finishing file(s) (1, 206.9 KB)
+0821.812 (0) Table wpug_wflivetraffichuman: Total expected rows (approximate): 0
+0821.815 (0) Table wpug_wflivetraffichuman: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=659) in 0.01 seconds
+0821.818 (0) Table wpug_wflivetraffichuman: finishing file(s) (2, 0.3 KB)
+0821.822 (0) Table wpug_wflocs: Total expected rows (approximate): 3
+0821.824 (0) Table wpug_wflocs: Rows added in this batch (next record: 1000): 3 (uncompressed bytes in this segment=1093) in 0.00 seconds
+0821.827 (0) Table wpug_wflocs: finishing file(s) (2, 0.5 KB)
+0821.835 (0) Table wpug_wflogins: Total expected rows (via COUNT): 757
+0821.842 (0) Table wpug_wflogins: Rows added in this batch (next record: 757): 757 (uncompressed bytes in this segment=162824) in 0.01 seconds
+0821.845 (0) Table wpug_wflogins: finishing file(s) (2, 15.5 KB)
+0821.849 (0) Table wpug_wfls_2fa_secrets: Total expected rows (via COUNT): 0
+0821.851 (0) Table wpug_wfls_2fa_secrets: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=680) in 0.00 seconds
+0821.853 (0) Table wpug_wfls_2fa_secrets: finishing file(s) (2, 0.4 KB)
+0821.857 (0) Table wpug_wfls_role_counts: Total expected rows (approximate): 0
+0821.858 (0) Table wpug_wfls_role_counts: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=558) in 0.00 seconds
+0821.862 (0) Table wpug_wfls_role_counts: finishing file(s) (2, 0.3 KB)
+0821.865 (0) Table wpug_wfls_settings: Total expected rows (approximate): 27
+0821.867 (0) Table wpug_wfls_settings: Rows added in this batch (next record: 1000): 27 (uncompressed bytes in this segment=1944) in 0.00 seconds
+0821.869 (0) Table wpug_wfls_settings: finishing file(s) (2, 0.9 KB)
+0821.875 (0) Table wpug_wfnotifications: Total expected rows (approximate): 3
+0821.877 (0) Table wpug_wfnotifications: Rows added in this batch (next record: 1000): 3 (uncompressed bytes in this segment=1699) in 0.01 seconds
+0821.881 (0) Table wpug_wfnotifications: finishing file(s) (2, 0.8 KB)
+0821.886 (0) Table wpug_wfpendingissues: Total expected rows (via COUNT): 0
+0821.888 (0) Table wpug_wfpendingissues: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=846) in 0.00 seconds
+0821.890 (0) Table wpug_wfpendingissues: finishing file(s) (2, 0.4 KB)
+0821.895 (0) Table wpug_wfreversecache: Total expected rows (approximate): 3
+0821.896 (0) Table wpug_wfreversecache: Rows added in this batch (next record: 1000): 3 (uncompressed bytes in this segment=821) in 0.00 seconds
+0821.899 (0) Table wpug_wfreversecache: finishing file(s) (2, 0.5 KB)
+0821.904 (0) Table wpug_wfsecurityevents: Total expected rows (via COUNT): 0
+0821.904 (0) Table wpug_wfsecurityevents: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=689) in 0.00 seconds
+0821.907 (0) Table wpug_wfsecurityevents: finishing file(s) (2, 0.4 KB)
+0821.912 (0) Table wpug_wfsnipcache: Total expected rows (via COUNT): 0
+0821.913 (0) Table wpug_wfsnipcache: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=724) in 0.00 seconds
+0821.916 (0) Table wpug_wfsnipcache: finishing file(s) (2, 0.4 KB)
+0821.920 (0) Table wpug_wfstatus: Total expected rows (approximate): 1328
+0821.928 (0) Table wpug_wfstatus: Rows added in this batch (next record: 45068): 1328 (uncompressed bytes in this segment=133268) in 0.01 seconds
+0821.931 (0) Table wpug_wfstatus: finishing file(s) (2, 23.1 KB)
+0821.935 (0) Table wpug_wftrafficrates: Total expected rows (approximate): 0
+0821.936 (0) Table wpug_wftrafficrates: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=573) in 0.00 seconds
+0821.939 (0) Table wpug_wftrafficrates: finishing file(s) (2, 0.3 KB)
+0821.943 (0) Table wpug_wfwaffailures: Total expected rows (via COUNT): 0
+0821.944 (0) Table wpug_wfwaffailures: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=534) in 0.00 seconds
+0821.946 (0) Table wpug_wfwaffailures: finishing file(s) (2, 0.3 KB)
+0821.953 (0) Table wpug_woocommerce_api_keys: Total expected rows (via COUNT): 0
+0821.953 (0) Table wpug_woocommerce_api_keys: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1041) in 0.00 seconds
+0821.957 (0) Table wpug_woocommerce_api_keys: finishing file(s) (2, 0.5 KB)
+0821.962 (0) Table wpug_woocommerce_attribute_taxonomies: Total expected rows (via COUNT): 0
+0821.963 (0) Table wpug_woocommerce_attribute_taxonomies: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=965) in 0.00 seconds
+0821.965 (0) Table wpug_woocommerce_attribute_taxonomies: finishing file(s) (2, 0.4 KB)
+0821.970 (0) Table wpug_woocommerce_downloadable_product_permissions: Total expected rows (via COUNT): 0
+0821.971 (0) Table wpug_woocommerce_downloadable_product_permissions: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1529) in 0.00 seconds
+0821.974 (0) Table wpug_woocommerce_downloadable_product_permissions: finishing file(s) (2, 0.5 KB)
+0821.979 (0) Table wpug_woocommerce_log: Total expected rows (via COUNT): 0
+0821.979 (0) Table wpug_woocommerce_log: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=730) in 0.00 seconds
+0821.982 (0) Table wpug_woocommerce_log: finishing file(s) (2, 0.4 KB)
+0821.988 (0) Table wpug_woocommerce_order_itemmeta: Total expected rows (via COUNT): 360
+0821.989 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0821.991 (0) Table wpug_woocommerce_order_itemmeta: Rows added in this batch (next record: 384): 360 (uncompressed bytes in this segment=15254) in 0.01 seconds
+0821.996 (0) Table wpug_woocommerce_order_itemmeta: finishing file(s) (2, 3.1 KB)
+0822.000 (0) Table wpug_woocommerce_order_items: Total expected rows (via COUNT): 45
+0822.000 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0822.005 (0) Table wpug_woocommerce_order_items: Rows added in this batch (next record: 48): 45 (uncompressed bytes in this segment=4317) in 0.01 seconds
+0822.008 (0) The time we have been running (822) is approaching the resumption interval (852) - increasing resumption interval to 853
+0822.010 (0) Table wpug_woocommerce_order_items: finishing file(s) (2, 1.3 KB)
+0822.016 (0) Table wpug_woocommerce_payment_tokenmeta: Total expected rows (via COUNT): 0
+0822.017 (0) Table wpug_woocommerce_payment_tokenmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=809) in 0.00 seconds
+0822.020 (0) Table wpug_woocommerce_payment_tokenmeta: finishing file(s) (2, 0.4 KB)
+0822.024 (0) Table wpug_woocommerce_payment_tokens: Total expected rows (via COUNT): 0
+0822.026 (0) Table wpug_woocommerce_payment_tokens: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=848) in 0.00 seconds
+0822.028 (0) Table wpug_woocommerce_payment_tokens: finishing file(s) (2, 0.4 KB)
+0822.053 (0) Table wpug_woocommerce_sessions: Total expected rows (via COUNT): 0
+0822.053 (0) Table wpug_woocommerce_sessions: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=749) in 0.00 seconds
+0822.056 (0) Table wpug_woocommerce_sessions: finishing file(s) (2, 0.4 KB)
+0822.060 (0) Table wpug_woocommerce_shipping_zone_locations: Total expected rows (via COUNT): 0
+0822.061 (0) Table wpug_woocommerce_shipping_zone_locations: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=902) in 0.00 seconds
+0822.064 (0) Table wpug_woocommerce_shipping_zone_locations: finishing file(s) (2, 0.4 KB)
+0822.069 (0) Table wpug_woocommerce_shipping_zone_methods: Total expected rows (via COUNT): 0
+0822.070 (0) Table wpug_woocommerce_shipping_zone_methods: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=804) in 0.00 seconds
+0822.072 (0) Table wpug_woocommerce_shipping_zone_methods: finishing file(s) (2, 0.4 KB)
+0822.076 (0) Table wpug_woocommerce_shipping_zones: Total expected rows (via COUNT): 0
+0822.077 (0) Table wpug_woocommerce_shipping_zones: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=665) in 0.00 seconds
+0822.079 (0) Table wpug_woocommerce_shipping_zones: finishing file(s) (2, 0.4 KB)
+0822.084 (0) Table wpug_woocommerce_tax_rate_locations: Total expected rows (via COUNT): 0
+0822.085 (0) Table wpug_woocommerce_tax_rate_locations: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=859) in 0.00 seconds
+0822.087 (0) Table wpug_woocommerce_tax_rate_locations: finishing file(s) (2, 0.4 KB)
+0822.092 (0) Table wpug_woocommerce_tax_rates: Total expected rows (via COUNT): 0
+0822.095 (0) Table wpug_woocommerce_tax_rates: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1290) in 0.01 seconds
+0822.097 (0) Table wpug_woocommerce_tax_rates: finishing file(s) (2, 0.5 KB)
+0822.102 (0) Table wpug_woodmart_wishlist_products: Total expected rows (via COUNT): 1
+0822.102 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0822.103 (0) Table wpug_woodmart_wishlist_products: Rows added in this batch (next record: 2): 1 (uncompressed bytes in this segment=772) in 0.00 seconds
+0822.106 (0) Table wpug_woodmart_wishlist_products: finishing file(s) (2, 0.4 KB)
+0822.111 (0) Table wpug_woodmart_wishlists: Total expected rows (via COUNT): 51
+0822.111 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0822.113 (0) Table wpug_woodmart_wishlists: Rows added in this batch (next record: 51): 51 (uncompressed bytes in this segment=2317) in 0.00 seconds
+0822.115 (0) Table wpug_woodmart_wishlists: finishing file(s) (2, 1 KB)
+0822.119 (0) Table wpug_wpmailsmtp_debug_events: Total expected rows (via COUNT): 0
+0822.121 (0) Table wpug_wpmailsmtp_debug_events: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=712) in 0.00 seconds
+0822.123 (0) Table wpug_wpmailsmtp_debug_events: finishing file(s) (2, 0.4 KB)
+0822.128 (0) Table wpug_wpmailsmtp_tasks_meta: Total expected rows (via COUNT): 1
+0822.129 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0822.130 (0) Table wpug_wpmailsmtp_tasks_meta: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=776) in 0.00 seconds
+0822.133 (0) Table wpug_wpmailsmtp_tasks_meta: finishing file(s) (2, 0.4 KB)
+0822.139 (0) Table wpug_yoast_indexable: Total expected rows (via COUNT): 69
+0822.139 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0822.143 (0) Table wpug_yoast_indexable: Rows added in this batch (next record: 202): 69 (uncompressed bytes in this segment=59265) in 0.01 seconds
+0822.146 (0) Table wpug_yoast_indexable: finishing file(s) (2, 12 KB)
+0822.149 (0) Table wpug_yoast_indexable_hierarchy: Total expected rows (approximate): 67
+0822.150 (0) Table wpug_yoast_indexable_hierarchy: Rows added in this batch (next record: 1000): 67 (uncompressed bytes in this segment=1897) in 0.00 seconds
+0822.152 (0) Table wpug_yoast_indexable_hierarchy: finishing file(s) (2, 0.6 KB)
+0822.160 (0) Table wpug_yoast_migrations: Total expected rows (via COUNT): 24
+0822.161 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0822.163 (0) Table wpug_yoast_migrations: Rows added in this batch (next record: 24): 24 (uncompressed bytes in this segment=1279) in 0.01 seconds
+0822.166 (0) Table wpug_yoast_migrations: finishing file(s) (2, 0.6 KB)
+0822.170 (0) Table wpug_yoast_primary_term: Total expected rows (via COUNT): 12
+0822.171 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0822.172 (0) Table wpug_yoast_primary_term: Rows added in this batch (next record: 12): 12 (uncompressed bytes in this segment=1843) in 0.00 seconds
+0822.174 (0) Table wpug_yoast_primary_term: finishing file(s) (2, 0.7 KB)
+0822.177 (0) Table wpug_yoast_seo_links: Total expected rows (via COUNT): 461
+0822.178 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0822.183 (0) Table wpug_yoast_seo_links: Rows added in this batch (next record: 1736): 461 (uncompressed bytes in this segment=87467) in 0.01 seconds
+0822.185 (0) Table wpug_yoast_seo_links: finishing file(s) (2, 6.2 KB)
+0822.186 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_options.table.tmpr345171.gz (1/145/fopen): adding to final database dump
+0822.190 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_options.table.gz (2/145/fopen): adding to final database dump
+0822.190 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_users.table.tmpr9.gz (3/145/fopen): adding to final database dump
+0822.191 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_users.table.gz (4/145/fopen): adding to final database dump
+0822.191 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_usermeta.table.tmpr326.gz (5/145/fopen): adding to final database dump
+0822.192 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_usermeta.table.gz (6/145/fopen): adding to final database dump
+0822.192 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_actionscheduler_actions.table.tmpr45968.gz (7/145/fopen): adding to final database dump
+0822.193 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_actionscheduler_actions.table.gz (8/145/fopen): adding to final database dump
+0822.193 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_actionscheduler_claims.table.tmpr16995.gz (9/145/fopen): adding to final database dump
+0822.193 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_actionscheduler_claims.table.gz (10/145/fopen): adding to final database dump
+0822.194 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_actionscheduler_groups.table.tmpr6.gz (11/145/fopen): adding to final database dump
+0822.194 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_actionscheduler_groups.table.gz (12/145/fopen): adding to final database dump
+0822.195 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_actionscheduler_logs.table.tmpr134980.gz (13/145/fopen): adding to final database dump
+0822.195 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_actionscheduler_logs.table.gz (14/145/fopen): adding to final database dump
+0822.195 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_commentmeta.table.tmpr0.gz (15/145/fopen): adding to final database dump
+0822.196 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_commentmeta.table.gz (16/145/fopen): adding to final database dump
+0822.196 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_comments.table.tmpr0.gz (17/145/fopen): adding to final database dump
+0822.197 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_comments.table.gz (18/145/fopen): adding to final database dump
+0822.197 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_e_notes.table.tmpr0.gz (19/145/fopen): adding to final database dump
+0822.198 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_e_notes.table.gz (20/145/fopen): adding to final database dump
+0822.198 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_e_notes_users_relations.table.tmpr0.gz (21/145/fopen): adding to final database dump
+0822.198 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_e_notes_users_relations.table.gz (22/145/fopen): adding to final database dump
+0822.199 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_links.table.tmpr0.gz (23/145/fopen): adding to final database dump
+0822.199 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_links.table.gz (24/145/fopen): adding to final database dump
+0822.200 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_postmeta.table.gz (25/145/fopen): adding to final database dump
+0822.244 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_posts.table.tmpr2835.gz (26/145/fopen): adding to final database dump
+0822.249 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_posts.table.gz (27/145/fopen): adding to final database dump
+0822.250 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_term_relationships.table.tmpr100001.gz (28/145/fopen): adding to final database dump
+0822.250 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_term_relationships.table.gz (29/145/fopen): adding to final database dump
+0822.251 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_term_taxonomy.table.tmpr38.gz (30/145/fopen): adding to final database dump
+0822.251 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_term_taxonomy.table.gz (31/145/fopen): adding to final database dump
+0822.252 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_termmeta.table.tmpr3.gz (32/145/fopen): adding to final database dump
+0822.252 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_termmeta.table.gz (33/145/fopen): adding to final database dump
+0822.253 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_terms.table.tmpr38.gz (34/145/fopen): adding to final database dump
+0822.253 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_terms.table.gz (35/145/fopen): adding to final database dump
+0822.254 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wpr_above_the_fold.table.tmpr132.gz (36/145/fopen): adding to final database dump
+0822.256 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wpr_above_the_fold.table.gz (37/145/fopen): adding to final database dump
+0822.257 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wpr_rocket_cache.table.tmpr138.gz (38/145/fopen): adding to final database dump
+0822.258 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wpr_rocket_cache.table.gz (39/145/fopen): adding to final database dump
+0822.258 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wpr_rucss_used_css.table.tmpr0.gz (40/145/fopen): adding to final database dump
+0822.259 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wpr_rucss_used_css.table.gz (41/145/fopen): adding to final database dump
+0822.260 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_cartflows_ca_cart_abandonment.table.tmpr1001.gz (42/145/fopen): adding to final database dump
+0822.260 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_cartflows_ca_cart_abandonment.table.gz (43/145/fopen): adding to final database dump
+0822.261 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_cartflows_ca_email_history.table.tmpr0.gz (44/145/fopen): adding to final database dump
+0822.261 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_cartflows_ca_email_history.table.gz (45/145/fopen): adding to final database dump
+0822.262 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_cartflows_ca_email_templates.table.tmpr4.gz (46/145/fopen): adding to final database dump
+0822.262 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_cartflows_ca_email_templates.table.gz (47/145/fopen): adding to final database dump
+0822.263 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_cartflows_ca_email_templates_meta.table.tmpr16.gz (48/145/fopen): adding to final database dump
+0822.263 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_cartflows_ca_email_templates_meta.table.gz (49/145/fopen): adding to final database dump
+0822.264 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_cleantalk_ac_log.table.tmpr1.gz (50/145/fopen): adding to final database dump
+0822.264 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_cleantalk_ac_log.table.gz (51/145/fopen): adding to final database dump
+0822.264 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_cleantalk_connection_reports.table.tmpr0.gz (52/145/fopen): adding to final database dump
+0822.265 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_cleantalk_connection_reports.table.gz (53/145/fopen): adding to final database dump
+0822.265 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_cleantalk_sessions.table.gz (54/145/fopen): adding to final database dump
+0822.864 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_cleantalk_sfw.table.tmpr0.gz (55/145/fopen): adding to final database dump
+0822.865 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_cleantalk_sfw.table.gz (56/145/fopen): adding to final database dump
+0822.866 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_cleantalk_sfw_logs.table.tmpr1001.gz (57/145/fopen): adding to final database dump
+0822.866 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_cleantalk_sfw_logs.table.gz (58/145/fopen): adding to final database dump
+0822.868 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_cleantalk_sfw_personal.table.tmpr5.gz (59/145/fopen): adding to final database dump
+0822.869 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_cleantalk_sfw_personal.table.gz (60/145/fopen): adding to final database dump
+0822.869 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_cleantalk_spamscan_logs.table.tmpr0.gz (61/145/fopen): adding to final database dump
+0822.870 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_cleantalk_spamscan_logs.table.gz (62/145/fopen): adding to final database dump
+0822.870 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_cleantalk_ua_bl.table.tmpr1.gz (63/145/fopen): adding to final database dump
+0822.871 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_cleantalk_ua_bl.table.gz (64/145/fopen): adding to final database dump
+0822.872 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_cleantalk_wc_spam_orders.table.tmpr0.gz (65/145/fopen): adding to final database dump
+0822.872 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_cleantalk_wc_spam_orders.table.gz (66/145/fopen): adding to final database dump
+0822.873 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_db7_forms.table.tmpr175.gz (67/145/fopen): adding to final database dump
+0822.873 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_db7_forms.table.gz (68/145/fopen): adding to final database dump
+0822.874 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_e_events.table.tmpr0.gz (69/145/fopen): adding to final database dump
+0822.874 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_e_events.table.gz (70/145/fopen): adding to final database dump
+0822.875 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_e_submissions.table.tmpr186.gz (71/145/fopen): adding to final database dump
+0822.876 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_e_submissions.table.gz (72/145/fopen): adding to final database dump
+0822.876 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_e_submissions_actions_log.table.tmpr439.gz (73/145/fopen): adding to final database dump
+0822.877 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_e_submissions_actions_log.table.gz (74/145/fopen): adding to final database dump
+0822.877 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_e_submissions_values.table.tmpr1167.gz (75/145/fopen): adding to final database dump
+0822.878 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_e_submissions_values.table.gz (76/145/fopen): adding to final database dump
+0822.878 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_hfcm_scripts.table.tmpr5.gz (77/145/fopen): adding to final database dump
+0822.879 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_hfcm_scripts.table.gz (78/145/fopen): adding to final database dump
+0822.879 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_imagify_files.table.tmpr0.gz (79/145/fopen): adding to final database dump
+0822.880 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_imagify_files.table.gz (80/145/fopen): adding to final database dump
+0822.880 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_imagify_folders.table.tmpr0.gz (81/145/fopen): adding to final database dump
+0822.881 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_imagify_folders.table.gz (82/145/fopen): adding to final database dump
+0822.881 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_leader_logs.table.tmpr69.gz (83/145/fopen): adding to final database dump
+0822.882 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_leader_logs.table.gz (84/145/fopen): adding to final database dump
+0822.883 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_pmxi_files.table.tmpr3.gz (85/145/fopen): adding to final database dump
+0822.884 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_pmxi_files.table.gz (86/145/fopen): adding to final database dump
+0822.884 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_pmxi_hash.table.tmpr1001.gz (87/145/fopen): adding to final database dump
+0822.885 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_pmxi_hash.table.gz (88/145/fopen): adding to final database dump
+0822.885 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_pmxi_history.table.tmpr2.gz (89/145/fopen): adding to final database dump
+0822.886 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_pmxi_history.table.gz (90/145/fopen): adding to final database dump
+0822.886 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_pmxi_images.table.tmpr43.gz (91/145/fopen): adding to final database dump
+0822.886 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_pmxi_images.table.gz (92/145/fopen): adding to final database dump
+0822.888 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_pmxi_imports.table.tmpr2.gz (93/145/fopen): adding to final database dump
+0822.889 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_pmxi_imports.table.gz (94/145/fopen): adding to final database dump
+0822.890 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_pmxi_posts.table.tmpr17.gz (95/145/fopen): adding to final database dump
+0822.891 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_pmxi_posts.table.gz (96/145/fopen): adding to final database dump
+0822.891 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_pmxi_templates.table.tmpr0.gz (97/145/fopen): adding to final database dump
+0822.892 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_pmxi_templates.table.gz (98/145/fopen): adding to final database dump
+0822.892 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_premmerce_search_words.table.tmpr187.gz (99/145/fopen): adding to final database dump
+0822.893 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_premmerce_search_words.table.gz (100/145/fopen): adding to final database dump
+0822.894 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_redirection_404.table.tmpr48439.gz (101/145/fopen): adding to final database dump
+0822.916 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_redirection_404.table.gz (102/145/fopen): adding to final database dump
+0822.917 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_redirection_groups.table.tmpr3.gz (103/145/fopen): adding to final database dump
+0822.918 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_redirection_groups.table.gz (104/145/fopen): adding to final database dump
+0822.919 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_redirection_items.table.tmpr4.gz (105/145/fopen): adding to final database dump
+0822.920 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_redirection_items.table.gz (106/145/fopen): adding to final database dump
+0822.921 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_redirection_logs.table.tmpr2591.gz (107/145/fopen): adding to final database dump
+0822.922 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_redirection_logs.table.gz (108/145/fopen): adding to final database dump
+0822.924 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_redirects.table.tmpr0.gz (109/145/fopen): adding to final database dump
+0822.925 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_redirects.table.gz (110/145/fopen): adding to final database dump
+0822.927 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_revslider_css.table.tmpr110.gz (111/145/fopen): adding to final database dump
+0822.928 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_revslider_css.table.gz (112/145/fopen): adding to final database dump
+0822.929 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_revslider_css_bkp.table.tmpr48.gz (113/145/fopen): adding to final database dump
+0822.931 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_revslider_css_bkp.table.gz (114/145/fopen): adding to final database dump
+0822.932 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_revslider_layer_animations.table.tmpr0.gz (115/145/fopen): adding to final database dump
+0822.934 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_revslider_layer_animations.table.gz (116/145/fopen): adding to final database dump
+0822.935 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_revslider_layer_animations_bkp.table.tmpr0.gz (117/145/fopen): adding to final database dump
+0822.937 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_revslider_layer_animations_bkp.table.gz (118/145/fopen): adding to final database dump
+0822.938 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_revslider_navigations.table.tmpr2.gz (119/145/fopen): adding to final database dump
+0822.939 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_revslider_navigations.table.gz (120/145/fopen): adding to final database dump
+0822.940 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_revslider_navigations_bkp.table.tmpr0.gz (121/145/fopen): adding to final database dump
+0822.940 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_revslider_navigations_bkp.table.gz (122/145/fopen): adding to final database dump
+0822.941 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_revslider_sliders.table.tmpr4.gz (123/145/fopen): adding to final database dump
+0822.942 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_revslider_sliders.table.gz (124/145/fopen): adding to final database dump
+0822.943 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_revslider_sliders_bkp.table.tmpr0.gz (125/145/fopen): adding to final database dump
+0822.943 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_revslider_sliders_bkp.table.gz (126/145/fopen): adding to final database dump
+0822.944 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_revslider_slides.table.tmpr11.gz (127/145/fopen): adding to final database dump
+0822.945 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_revslider_slides.table.gz (128/145/fopen): adding to final database dump
+0822.946 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_revslider_slides_bkp.table.tmpr0.gz (129/145/fopen): adding to final database dump
+0822.946 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_revslider_slides_bkp.table.gz (130/145/fopen): adding to final database dump
+0822.947 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_revslider_static_slides.table.tmpr4.gz (131/145/fopen): adding to final database dump
+0822.948 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_revslider_static_slides.table.gz (132/145/fopen): adding to final database dump
+0822.948 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_revslider_static_slides_bkp.table.tmpr0.gz (133/145/fopen): adding to final database dump
+0822.948 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_revslider_static_slides_bkp.table.gz (134/145/fopen): adding to final database dump
+0822.949 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_sgpb_subscribers.table.tmpr0.gz (135/145/fopen): adding to final database dump
+0822.950 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_sgpb_subscribers.table.gz (136/145/fopen): adding to final database dump
+0822.950 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_sgpb_subscription_error_log.table.tmpr0.gz (137/145/fopen): adding to final database dump
+0822.951 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_sgpb_subscription_error_log.table.gz (138/145/fopen): adding to final database dump
+0822.953 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_admin_note_actions.table.tmpr22126.gz (139/145/fopen): adding to final database dump
+0822.954 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_admin_note_actions.table.gz (140/145/fopen): adding to final database dump
+0822.955 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_admin_notes.table.tmpr143.gz (141/145/fopen): adding to final database dump
+0822.956 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_admin_notes.table.gz (142/145/fopen): adding to final database dump
+0822.956 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_category_lookup.table.tmpr1001.gz (143/145/fopen): adding to final database dump
+0822.958 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_category_lookup.table.gz (144/145/fopen): adding to final database dump
+0822.958 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_customer_lookup.table.tmpr21.gz (145/145/fopen): adding to final database dump
+0822.959 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_customer_lookup.table.gz (146/145/fopen): adding to final database dump
+0822.960 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_download_log.table.tmpr0.gz (147/145/fopen): adding to final database dump
+0822.961 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_download_log.table.gz (148/145/fopen): adding to final database dump
+0822.961 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_order_coupon_lookup.table.tmpr1.gz (149/145/fopen): adding to final database dump
+0822.962 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_order_coupon_lookup.table.gz (150/145/fopen): adding to final database dump
+0822.963 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_order_product_lookup.table.tmpr48.gz (151/145/fopen): adding to final database dump
+0822.964 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_order_product_lookup.table.gz (152/145/fopen): adding to final database dump
+0822.964 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_order_stats.table.tmpr2083.gz (153/145/fopen): adding to final database dump
+0822.965 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_order_stats.table.gz (154/145/fopen): adding to final database dump
+0822.966 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_order_tax_lookup.table.tmpr1.gz (155/145/fopen): adding to final database dump
+0822.967 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_order_tax_lookup.table.gz (156/145/fopen): adding to final database dump
+0822.967 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_product_attributes_lookup.table.tmpr1.gz (157/145/fopen): adding to final database dump
+0822.968 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_product_attributes_lookup.table.gz (158/145/fopen): adding to final database dump
+0822.968 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_product_download_directories.table.tmpr0.gz (159/145/fopen): adding to final database dump
+0822.969 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_product_download_directories.table.gz (160/145/fopen): adding to final database dump
+0822.970 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_product_meta_lookup.table.tmpr2135.gz (161/145/fopen): adding to final database dump
+0822.970 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_product_meta_lookup.table.gz (162/145/fopen): adding to final database dump
+0822.971 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_rate_limits.table.tmpr0.gz (163/145/fopen): adding to final database dump
+0822.972 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_rate_limits.table.gz (164/145/fopen): adding to final database dump
+0822.972 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_reserved_stock.table.tmpr1.gz (165/145/fopen): adding to final database dump
+0822.973 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_reserved_stock.table.gz (166/145/fopen): adding to final database dump
+0822.974 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_tax_rate_classes.table.tmpr3.gz (167/145/fopen): adding to final database dump
+0822.974 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_tax_rate_classes.table.gz (168/145/fopen): adding to final database dump
+0822.975 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_webhooks.table.tmpr0.gz (169/145/fopen): adding to final database dump
+0822.975 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wc_webhooks.table.gz (170/145/fopen): adding to final database dump
+0822.976 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfblockediplog.table.tmpr1001.gz (171/145/fopen): adding to final database dump
+0822.976 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfblockediplog.table.gz (172/145/fopen): adding to final database dump
+0822.977 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfblocks7.table.tmpr0.gz (173/145/fopen): adding to final database dump
+0822.978 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfblocks7.table.gz (174/145/fopen): adding to final database dump
+0822.978 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfconfig.table.tmpr1001.gz (175/145/fopen): adding to final database dump
+0823.021 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfconfig.table.gz (176/145/fopen): adding to final database dump
+0823.022 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfcrawlers.table.tmpr1001.gz (177/145/fopen): adding to final database dump
+0823.024 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfcrawlers.table.gz (178/145/fopen): adding to final database dump
+0823.025 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wffilechanges.table.tmpr1.gz (179/145/fopen): adding to final database dump
+0823.026 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wffilechanges.table.gz (180/145/fopen): adding to final database dump
+0823.028 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wffilemods.table.gz (181/145/fopen): adding to final database dump
+0823.314 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfhits.table.tmpr11711.gz (182/145/fopen): adding to final database dump
+0823.325 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfhits.table.gz (183/145/fopen): adding to final database dump
+0823.326 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfhoover.table.tmpr0.gz (184/145/fopen): adding to final database dump
+0823.327 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfhoover.table.gz (185/145/fopen): adding to final database dump
+0823.328 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfissues.table.tmpr6865.gz (186/145/fopen): adding to final database dump
+0823.328 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfissues.table.gz (187/145/fopen): adding to final database dump
+0823.329 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfknownfilelist.table.gz (188/145/fopen): adding to final database dump
+0823.361 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wflivetraffichuman.table.tmpr1.gz (189/145/fopen): adding to final database dump
+0823.362 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wflivetraffichuman.table.gz (190/145/fopen): adding to final database dump
+0823.363 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wflocs.table.tmpr1001.gz (191/145/fopen): adding to final database dump
+0823.363 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wflocs.table.gz (192/145/fopen): adding to final database dump
+0823.364 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wflogins.table.tmpr758.gz (193/145/fopen): adding to final database dump
+0823.365 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wflogins.table.gz (194/145/fopen): adding to final database dump
+0823.365 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfls_2fa_secrets.table.tmpr0.gz (195/145/fopen): adding to final database dump
+0823.366 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfls_2fa_secrets.table.gz (196/145/fopen): adding to final database dump
+0823.366 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfls_role_counts.table.tmpr1.gz (197/145/fopen): adding to final database dump
+0823.367 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfls_role_counts.table.gz (198/145/fopen): adding to final database dump
+0823.367 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfls_settings.table.tmpr1001.gz (199/145/fopen): adding to final database dump
+0823.371 (0) The time we have been running (823.4) is approaching the resumption interval (853) - increasing resumption interval to 854
+0823.372 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfls_settings.table.gz (200/145/fopen): adding to final database dump
+0823.373 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfnotifications.table.tmpr1001.gz (201/145/fopen): adding to final database dump
+0823.374 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfnotifications.table.gz (202/145/fopen): adding to final database dump
+0823.374 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfpendingissues.table.tmpr0.gz (203/145/fopen): adding to final database dump
+0823.375 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfpendingissues.table.gz (204/145/fopen): adding to final database dump
+0823.376 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfreversecache.table.tmpr1001.gz (205/145/fopen): adding to final database dump
+0823.377 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfreversecache.table.gz (206/145/fopen): adding to final database dump
+0823.378 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfsecurityevents.table.tmpr0.gz (207/145/fopen): adding to final database dump
+0823.379 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfsecurityevents.table.gz (208/145/fopen): adding to final database dump
+0823.380 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfsnipcache.table.tmpr0.gz (209/145/fopen): adding to final database dump
+0823.381 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfsnipcache.table.gz (210/145/fopen): adding to final database dump
+0823.382 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfstatus.table.tmpr45069.gz (211/145/fopen): adding to final database dump
+0823.383 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfstatus.table.gz (212/145/fopen): adding to final database dump
+0823.383 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wftrafficrates.table.tmpr1.gz (213/145/fopen): adding to final database dump
+0823.384 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wftrafficrates.table.gz (214/145/fopen): adding to final database dump
+0823.384 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfwaffailures.table.tmpr0.gz (215/145/fopen): adding to final database dump
+0823.385 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wfwaffailures.table.gz (216/145/fopen): adding to final database dump
+0823.386 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_api_keys.table.tmpr0.gz (217/145/fopen): adding to final database dump
+0823.387 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_api_keys.table.gz (218/145/fopen): adding to final database dump
+0823.387 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_attribute_taxonomies.table.tmpr0.gz (219/145/fopen): adding to final database dump
+0823.388 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_attribute_taxonomies.table.gz (220/145/fopen): adding to final database dump
+0823.388 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_downloadable_product_permissions.table.tmpr0.gz (221/145/fopen): adding to final database dump
+0823.390 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_downloadable_product_permissions.table.gz (222/145/fopen): adding to final database dump
+0823.390 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_log.table.tmpr0.gz (223/145/fopen): adding to final database dump
+0823.391 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_log.table.gz (224/145/fopen): adding to final database dump
+0823.391 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_order_itemmeta.table.tmpr385.gz (225/145/fopen): adding to final database dump
+0823.392 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_order_itemmeta.table.gz (226/145/fopen): adding to final database dump
+0823.393 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_order_items.table.tmpr49.gz (227/145/fopen): adding to final database dump
+0823.393 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_order_items.table.gz (228/145/fopen): adding to final database dump
+0823.394 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_payment_tokenmeta.table.tmpr0.gz (229/145/fopen): adding to final database dump
+0823.395 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_payment_tokenmeta.table.gz (230/145/fopen): adding to final database dump
+0823.395 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_payment_tokens.table.tmpr0.gz (231/145/fopen): adding to final database dump
+0823.396 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_payment_tokens.table.gz (232/145/fopen): adding to final database dump
+0823.397 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_sessions.table.tmpr0.gz (233/145/fopen): adding to final database dump
+0823.397 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_sessions.table.gz (234/145/fopen): adding to final database dump
+0823.397 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_shipping_zone_locations.table.tmpr0.gz (235/145/fopen): adding to final database dump
+0823.398 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_shipping_zone_locations.table.gz (236/145/fopen): adding to final database dump
+0823.398 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_shipping_zone_methods.table.tmpr0.gz (237/145/fopen): adding to final database dump
+0823.399 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_shipping_zone_methods.table.gz (238/145/fopen): adding to final database dump
+0823.399 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_shipping_zones.table.tmpr0.gz (239/145/fopen): adding to final database dump
+0823.400 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_shipping_zones.table.gz (240/145/fopen): adding to final database dump
+0823.400 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_tax_rate_locations.table.tmpr0.gz (241/145/fopen): adding to final database dump
+0823.401 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_tax_rate_locations.table.gz (242/145/fopen): adding to final database dump
+0823.401 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_tax_rates.table.tmpr0.gz (243/145/fopen): adding to final database dump
+0823.402 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woocommerce_tax_rates.table.gz (244/145/fopen): adding to final database dump
+0823.402 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woodmart_wishlist_products.table.tmpr3.gz (245/145/fopen): adding to final database dump
+0823.403 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woodmart_wishlist_products.table.gz (246/145/fopen): adding to final database dump
+0823.403 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woodmart_wishlists.table.tmpr52.gz (247/145/fopen): adding to final database dump
+0823.404 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_woodmart_wishlists.table.gz (248/145/fopen): adding to final database dump
+0823.404 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wpmailsmtp_debug_events.table.tmpr0.gz (249/145/fopen): adding to final database dump
+0823.404 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wpmailsmtp_debug_events.table.gz (250/145/fopen): adding to final database dump
+0823.405 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wpmailsmtp_tasks_meta.table.tmpr2.gz (251/145/fopen): adding to final database dump
+0823.406 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_wpmailsmtp_tasks_meta.table.gz (252/145/fopen): adding to final database dump
+0823.406 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_yoast_indexable.table.tmpr203.gz (253/145/fopen): adding to final database dump
+0823.407 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_yoast_indexable.table.gz (254/145/fopen): adding to final database dump
+0823.407 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_yoast_indexable_hierarchy.table.tmpr1001.gz (255/145/fopen): adding to final database dump
+0823.408 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_yoast_indexable_hierarchy.table.gz (256/145/fopen): adding to final database dump
+0823.408 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_yoast_migrations.table.tmpr25.gz (257/145/fopen): adding to final database dump
+0823.409 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_yoast_migrations.table.gz (258/145/fopen): adding to final database dump
+0823.409 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_yoast_primary_term.table.tmpr13.gz (259/145/fopen): adding to final database dump
+0823.410 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_yoast_primary_term.table.gz (260/145/fopen): adding to final database dump
+0823.410 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_yoast_seo_links.table.tmpr1737.gz (261/145/fopen): adding to final database dump
+0823.411 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db-table-wpug_yoast_seo_links.table.gz (262/145/fopen): adding to final database dump
+0823.415 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db.gz: finished writing out complete database file (11180.7 KB)
+0823.526 (0) Total database tables backed up: 133 (backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db.gz, size: 11449143, sha1: cd019b4fb22265b84f1754783f670fc944a739d7, sha256: 68537909af8951128685b7382dc9d8164e6759b420444335d6b68bd7e437bcf3)
+0823.529 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-plugins.zip: plugins: This file has already been successfully processed
+0823.530 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-themes.zip: themes: This file has already been successfully processed
+0823.530 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads.zip: uploads: This file has already been successfully processed
+0823.531 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-uploads2.zip: uploads: This file has already been successfully processed
+0823.531 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-mu-plugins.zip: mu-plugins: This file has already been successfully processed
+0823.532 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-others.zip: others: This file has already been successfully processed
+0823.532 (0) backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db.gz: db: This file has not yet been successfully uploaded: will queue
+0823.533 (0) Saving backup history. Total backup size: 777.7 MB
+0823.535 (0) Requesting upload of the files that have not yet been successfully uploaded (1)
+0823.537 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0823.538 (0) No remote despatch: user chose no remote backup service
+0823.538 (0) Recording as successfully uploaded: backup_2026-01-21-1344_wwwelenalcoil_2d189f3228d8-db.gz
+0823.540 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0823.541 (0) Number of backup sets in history: 1; groups (db): 1
+0823.542 (0) Examining (for databases) backup set with group_id=0, nonce=2d189f3228d8, datestamp=1768995893 (Jan 21 2026 11:44:53)
+0823.542 (0) This backup set is the backup set just made, so will not be deleted.
+0823.542 (0) Number of backup sets in history: 1; groups (files): 1
+0823.543 (0) Examining (for files) backup set with nonce=2d189f3228d8, datestamp=1768995893 (Jan 21 2026 11:44:53)
+0823.543 (0) This backup set is the backup set just made, so will not be deleted.
+0823.543 (0) This backup set is the backup set just made, so will not be deleted.
+0823.543 (0) This backup set is the backup set just made, so will not be deleted.
+0823.543 (0) This backup set is the backup set just made, so will not be deleted.
+0823.543 (0) This backup set is the backup set just made, so will not be deleted.
+0823.543 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0823.543 (0) Retain: saving new backup history (sets now: 1) and finishing retain operation
+0823.545 (0) Resume backup (2d189f3228d8, 0): finish run
+0823.546 (0) Decremented the semaphore (fd) by 1
+0823.547 (0) Semaphore (fd) unlocked
+0823.548 (0) There were no errors in the uploads, so the 'resume' event (1) is being unscheduled
+0823.550 (0) No email will/can be sent - the user has not configured an email address.
+0823.551 (0) The backup succeeded and is now complete
